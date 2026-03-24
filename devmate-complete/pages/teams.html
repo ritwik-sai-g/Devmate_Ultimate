@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teams - DevMate</title>
+    <meta name="description" content="Manage your active and completed projects, and collaborate with your teams.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css?v=2">
+</head>
+
+<body>
+    <!-- Dashboard Layout -->
+    <div class="dashboard-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="../index.html" class="sidebar-logo">DevMate</a>
+            </div>
+
+            <nav class="sidebar-nav">
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="dashboard.html" class="nav-item-link">
+                            <span class="nav-icon">🏠</span>
+                            <span class="nav-text">Home</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="discover.html" class="nav-item-link">
+                            <span class="nav-icon">🔍</span>
+                            <span class="nav-text">Discover</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="projects.html" class="nav-item-link">
+                            <span class="nav-icon">💡</span>
+                            <span class="nav-text">Projects</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="teams.html" class="nav-item-link">
+                            <span class="nav-icon">👥</span>
+                            <span class="nav-text">Teams</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="team-chat.html" class="nav-item-link">
+                            <span class="nav-icon">💬</span>
+                            <span class="nav-text">Team Chat</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="personal-chat.html" class="nav-item-link">
+                            <span class="nav-icon">📱</span>
+                            <span class="nav-text">Personal Chat</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="events.html" class="nav-item-link">
+                            <span class="nav-icon">📅</span>
+                            <span class="nav-text">Events</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="resources.html" class="nav-item-link">
+                            <span class="nav-icon">📚</span>
+                            <span class="nav-text">Resources</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="profile.html" class="nav-item-link">
+                            <span class="nav-icon">👤</span>
+                            <span class="nav-text">Profile</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- User Profile Card -->
+            <div class="sidebar-profile">
+                <div class="profile-avatar-small">U</div>
+                <div class="profile-info-small">
+                    <div class="profile-name-small">Loading...</div>
+                    <div class="profile-college-small"></div>
+                </div>
+            </div>
+
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content" id="mainContent">
+            <!-- Header Bar -->
+            <header class="content-header">
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Search teams, projects, or members..."
+                        id="searchInput">
+                </div>
+                <div class="header-actions">
+                    <div class="notification-container">
+                        <button class="notification-bell" id="notificationBell">
+                            🔔
+                            <span class="notification-dot" id="notificationDot"></span>
+                        </button>
+                        <div class="notification-dropdown" id="notificationDropdown">
+                            <div class="notification-header">Notifications</div>
+                            <div class="notification-item">
+                                <span class="notification-text">New message from Priya Sharma</span>
+                                <span class="notification-time">2 min ago</span>
+                            </div>
+                            <div class="notification-item">
+                                <span class="notification-text">Your team "AI Study Assistant" has an update</span>
+                                <span class="notification-time">5 min ago</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="profile.html" class="profile-avatar">M</a>
+                </div>
+            </header>
+
+            <!-- Coming Soon Section -->
+            <div
+                style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 80vh; padding: 2rem;">
+                <h1
+                    style="font-family: var(--font-heading); font-size: 3.5rem; font-weight: 700; color: var(--primary-color); margin-bottom: 1rem; text-align: center;">
+                    Coming Soon 🚀</h1>
+                <p
+                    style="font-family: var(--font-body); font-size: 1.2rem; color: var(--text-muted); margin-bottom: 2rem; text-align: center; max-width: 600px;">
+                    We're working hard to bring you the Teams feature. Stay tuned for updates!</p>
+                <a href="dashboard.html"
+                    style="padding: 0.75rem 2rem; background-color: var(--primary-color); color: white; border-radius: 8px; text-decoration: none; font-weight: 500; font-family: var(--font-body); transition: all 0.3s ease;">←
+                    Back to Dashboard</a>
+            </div>
+            <div class="teams-header">
+                <h1 class="page-title">Your Teams</h1>
+                <p class="page-subtitle">Manage your active projects and collaborate with your teammates.</p>
+            </div>
+
+            <!-- Teams List -->
+            <section class="teams-section">
+                <h2 class="section-title">Active Projects</h2>
+                <div class="teams-list-container">
+                    <div class="team-item glass-panel">
+                        <div class="team-info">
+                            <h3 class="team-name">AI-Powered Study Assistant</h3>
+                            <p class="team-lead">Team Lead: Priya Sharma</p>
+                            <div class="team-skills">
+                                <span class="skill-tag">Machine Learning</span>
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">TensorFlow</span>
+                            </div>
+                        </div>
+                        <div class="team-actions">
+                            <div class="team-members-avatars">
+                                <div class="avatar">PS</div>
+                                <div class="avatar">AP</div>
+                                <div class="avatar">AR</div>
+                            </div>
+                            <button class="btn btn-secondary">View Details</button>
+                        </div>
+                    </div>
+
+                    <div class="team-item glass-panel">
+                        <div class="team-info">
+                            <h3 class="team-name">Sustainable Campus App</h3>
+                            <p class="team-lead">Team Lead: Arjun Patel</p>
+                            <div class="team-skills">
+                                <span class="skill-tag">Flutter</span>
+                                <span class="skill-tag">Firebase</span>
+                            </div>
+                        </div>
+                        <div class="team-actions">
+                            <div class="team-members-avatars">
+                                <div class="avatar">AP</div>
+                                <div class="avatar">AR</div>
+                            </div>
+                            <button class="btn btn-secondary">View Details</button>
+                        </div>
+                    </div>
+
+                    <div class="team-item glass-panel">
+                        <div class="team-info">
+                            <h3 class="team-name">Blockchain Voting System</h3>
+                            <p class="team-lead">Team Lead: Ananya Reddy</p>
+                            <div class="team-skills">
+                                <span class="skill-tag">Blockchain</span>
+                                <span class="skill-tag">Solidity</span>
+                            </div>
+                        </div>
+                        <div class="team-actions">
+                            <div class="team-members-avatars">
+                                <div class="avatar">AR</div>
+                                <div class="avatar">PS</div>
+                            </div>
+                            <button class="btn btn-secondary">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Completed Projects -->
+            <section class="teams-section">
+                <h2 class="section-title">Completed Projects</h2>
+                <div class="teams-list-container">
+                    <div class="team-item glass-panel">
+                        <div class="team-info">
+                            <h3 class="team-name">Automated Code Review Tool</h3>
+                            <p class="team-lead">Team Lead: Rohit Kumar</p>
+                            <div class="team-skills">
+                                <span class="skill-tag">Static Analysis</span>
+                                <span class="skill-tag">Python</span>
+                            </div>
+                        </div>
+                        <div class="team-actions">
+                            <div class="team-members-avatars">
+                                <div class="avatar">RK</div>
+                                <div class="avatar">PS</div>
+                            </div>
+                            <button class="btn btn-secondary">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+    </div>
+    </main>
+    </div>
+
+    <script src="../js/api.js?v=2"></script>
+    <script src="../js/app.js?v=2"></script>
+    <script>
+        // Sidebar is fixed open; collapse/expand removed across app
+
+        // Notification dropdown functionality
+        const notificationBell = document.getElementById('notificationBell');
+        const notificationDropdown = document.getElementById('notificationDropdown');
+
+        notificationBell.addEventListener('click', (e) => {
+            e.stopPropagation();
+            notificationDropdown.classList.toggle('show');
+        });
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!notificationBell.contains(e.target) && !notificationDropdown.contains(e.target)) {
+                notificationDropdown.classList.remove('show');
+            }
+        });
+
+        // API-driven teams list
+        (function () {
+            async function loadMyTeams() {
+                try {
+                    const data = await DevMateAPI.teams.getMyTeams();
+                    const container = document.querySelector('.teams-list-container');
+                    if (!container || !data || !data.teams) return;
+                    container.innerHTML = '';
+                    if (data.teams.length === 0) {
+                        container.innerHTML = '<div style="padding:1.5rem;color:var(--text-muted);">Please create your new project.</div>';
+                        return;
+                    }
+                    data.teams.forEach(t => {
+                        const p = t.project || {};
+                        const skills = (p.required_skills || []).slice(0, 3).map(s => s.name || (s.skill && s.skill.name)).filter(Boolean);
+                        const teamMembers = p.team_members || [];
+
+                        // Get avatars for team members (show up to 5)
+                        const memberAvatars = teamMembers.slice(0, 5).map(member => {
+                            const user = member.user || member;
+                            const name = user?.name || member?.name || '?';
+                            const avatar = user?.avatar || (name ? name[0].toUpperCase() : '?');
+                            return `<div class="avatar" title="${name}">${avatar}</div>`;
+                        }).join('');
+
+                        // Show role indicator
+                        const roleBadge = t.role === 'creator' ? '<span style="font-size: 0.75rem; color: var(--accent); font-weight: 600;">(Creator)</span>' : '';
+
+                        const item = document.createElement('div');
+                        item.className = 'team-item glass-panel';
+                        item.innerHTML = `
+                            <div class="team-info">
+                                <h3 class="team-name">${p.title || 'Project'}</h3>
+                                <p class="team-lead">Team Lead: ${(p.creator && p.creator.name) || 'Creator'} ${roleBadge}</p>
+                                ${skills.length ? `<div class=\"team-skills\">${skills.map(s => `<span class=\"skill-tag\">${s}</span>`).join('')}</div>` : ''}
+                            </div>
+                            <div class="team-actions">
+                                <div class="team-members-avatars">
+                                    ${memberAvatars || '<div style="color: var(--text-muted); font-size: 0.875rem;">No members yet</div>'}
+                                </div>
+                                <button class="btn btn-secondary" onclick="window.openProjectModal && window.openProjectModal(${p.id}, true)">View Details</button>
+                            </div>
+                        `;
+                        container.appendChild(item);
+                    });
+                } catch (e) {
+                    console.log('Teams API not available or not authenticated. Using static fallback.');
+                }
+            }
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', loadMyTeams);
+            } else {
+                loadMyTeams();
+            }
+        })();
+
+        // Search functionality
+        const searchInput = document.getElementById('searchInput');
+        const teamItems = document.querySelectorAll('.team-item');
+
+        function filterTeams() {
+            const searchTerm = searchInput.value.toLowerCase();
+
+            teamItems.forEach(item => {
+                const teamName = item.querySelector('.team-name').textContent.toLowerCase();
+                const teamLead = item.querySelector('.team-lead').textContent.toLowerCase();
+                const teamSkills = Array.from(item.querySelectorAll('.skill-tag'))
+                    .map(skill => skill.textContent.toLowerCase())
+                    .join(' ');
+
+                const matchesSearch = teamName.includes(searchTerm) ||
+                    teamLead.includes(searchTerm) ||
+                    teamSkills.includes(searchTerm);
+
+                if (matchesSearch) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        searchInput.addEventListener('input', filterTeams);
+    </script>
+</body>
+
+</html>

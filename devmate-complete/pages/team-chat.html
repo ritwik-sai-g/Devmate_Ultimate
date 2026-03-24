@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Chat - DevMate</title>
+    <meta name="description" content="Collaborate with your team members in dedicated project chats.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css?v=2">
+</head>
+
+<body>
+    <!-- Dashboard Layout -->
+    <div class="dashboard-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="../index.html" class="sidebar-logo">DevMate</a>
+            </div>
+
+            <nav class="sidebar-nav">
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="dashboard.html" class="nav-item-link">
+                            <span class="nav-icon">🏠</span>
+                            <span class="nav-text">Home</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="discover.html" class="nav-item-link">
+                            <span class="nav-icon">🔍</span>
+                            <span class="nav-text">Discover</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="projects.html" class="nav-item-link">
+                            <span class="nav-icon">💡</span>
+                            <span class="nav-text">Projects</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="teams.html" class="nav-item-link">
+                            <span class="nav-icon">👥</span>
+                            <span class="nav-text">Teams</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="team-chat.html" class="nav-item-link">
+                            <span class="nav-icon">💬</span>
+                            <span class="nav-text">Team Chat</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="personal-chat.html" class="nav-item-link">
+                            <span class="nav-icon">📱</span>
+                            <span class="nav-text">Personal Chat</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="events.html" class="nav-item-link">
+                            <span class="nav-icon">📅</span>
+                            <span class="nav-text">Events</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="resources.html" class="nav-item-link">
+                            <span class="nav-icon">📚</span>
+                            <span class="nav-text">Resources</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="profile.html" class="nav-item-link">
+                            <span class="nav-icon">👤</span>
+                            <span class="nav-text">Profile</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- User Profile Card -->
+            <div class="sidebar-profile">
+                <div class="profile-avatar-small">U</div>
+                <div class="profile-info-small">
+                    <div class="profile-name-small">Loading...</div>
+                    <div class="profile-college-small"></div>
+                </div>
+            </div>
+
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Coming Soon Section -->
+            <div
+                style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 80vh; padding: 2rem; width: 100%;">
+                <h1
+                    style="font-family: var(--font-heading); font-size: 3.5rem; font-weight: 700; color: var(--primary-color); margin-bottom: 1rem; text-align: center;">
+                    Coming Soon 🚀</h1>
+                <p
+                    style="font-family: var(--font-body); font-size: 1.2rem; color: var(--text-muted); margin-bottom: 2rem; text-align: center; max-width: 600px;">
+                    We're working hard to bring you the Team Chat feature. Stay tuned for updates!</p>
+                <a href="dashboard.html"
+                    style="padding: 0.75rem 2rem; background-color: var(--primary-color); color: white; border-radius: 8px; text-decoration: none; font-weight: 500; font-family: var(--font-body); transition: all 0.3s ease;">←
+                    Back to Dashboard</a>
+            </div>
+            <ul id="team-list">
+                <!-- Teams will be dynamically loaded here -->
+                <li style="text-align: center; padding: 2rem; color: var(--text-muted);">
+                    Loading teams...
+                </li>
+            </ul>
+    </div>
+
+    <!-- Chat Area -->
+    <div class="chat-area" id="chatArea">
+        <div class="chat-header" id="chatHeader" style="display: none;">
+            <h3 id="chat-team-name" style="color: var(--text-primary);"></h3>
+            <div class="team-members-avatars" id="teamMembersAvatars"></div>
+        </div>
+        <div class="messages-container" id="messages-container"
+            style="max-height: calc(100vh - 280px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--accent-primary) var(--bg-secondary); padding: 1rem;">
+            <!-- Messages will be loaded here -->
+        </div>
+        <div class="message-input-area" id="messageInputArea" style="display: none;">
+            <input type="text" placeholder="Type your message..." class="message-input" id="teamMessageInput">
+            <button class="btn btn-primary" id="sendTeamMessageBtn">Send</button>
+        </div>
+    </div>
+    </div>
+    </main>
+    </div>
+
+    <script src="../js/api.js?v=2"></script>
+    <script src="../js/app.js?v=2"></script>
+    <script>
+        function toggleNotifications() {
+            const dot = document.getElementById("notification-dot");
+            dot.style.display = dot.style.display === "none" ? "block" : "none";
+        }
+
+        document.addEventListener("DOMContentLoaded", async () => {
+            let currentUser = null;
+            let currentTeams = [];
+            let currentSelectedTeamId = null;
+
+            // Message storage using localStorage (similar to personal chat)
+            function getTeamMessageKey(projectId) {
+                return `devmate_team_messages_${projectId}`;
+            }
+
+            function saveTeamMessage(projectId, messageData) {
+                try {
+                    const key = getTeamMessageKey(projectId);
+                    const messages = getTeamMessages(projectId);
+                    messages.push({
+                        ...messageData,
+                        timestamp: new Date().toISOString(),
+                        id: Date.now()
+                    });
+                    localStorage.setItem(key, JSON.stringify(messages));
+                    return messages;
+                } catch (e) {
+                    console.error('Error saving team message:', e);
+                    return [];
+                }
+            }
+
+            function getTeamMessages(projectId) {
+                try {
+                    const key = getTeamMessageKey(projectId);
+                    const stored = localStorage.getItem(key);
+                    return stored ? JSON.parse(stored) : [];
+                } catch (e) {
+                    console.error('Error loading team messages:', e);
+                    return [];
+                }
+            }
+
+            function formatTime(timestamp) {
+                if (!timestamp) return 'Just now';
+                const date = new Date(timestamp);
+                const now = new Date();
+                const diff = now - date;
+                const minutes = Math.floor(diff / 60000);
+                const hours = Math.floor(minutes / 60);
+                const days = Math.floor(hours / 24);
+
+                if (minutes < 1) return 'Just now';
+                if (minutes < 60) return `${minutes}m ago`;
+                if (hours < 24) return `${hours}h ago`;
+                if (days < 7) return `${days}d ago`;
+                return date.toLocaleDateString();
+            }
+
+            function getAvatarColor(initials) {
+                const colors = [
+                    '#FF6B6B, #4ECDC4',
+                    '#667eea, #764ba2',
+                    '#FFD700, #FFA500',
+                    '#4ECDC4, #C7F0BD',
+                    '#f093fb, #f5576c',
+                    '#4facfe, #00f2fe',
+                    '#fa709a, #fee140',
+                    '#30cfd0, #330867'
+                ];
+                const index = initials.charCodeAt(0) % colors.length;
+                return colors[index];
+            }
+
+            // Load teams from API
+            async function loadTeams() {
+                const teamList = document.getElementById('team-list');
+                const chatArea = document.getElementById('chatArea');
+
+                try {
+                    currentUser = await DevMateAPI.auth.getCurrentUser();
+                    if (!currentUser) {
+                        showEmptyState('Please log in to view your teams.');
+                        return;
+                    }
+
+                    window.__currentUser = currentUser;
+
+                    const teamsData = await DevMateAPI.teams.getMyTeams();
+
+                    if (!teamsData || !teamsData.teams || teamsData.teams.length === 0) {
+                        showEmptyState('No teams yet. Create a project or join an existing one to start collaborating.');
+                        return;
+                    }
+
+                    currentTeams = teamsData.teams;
+
+                    // Render teams list
+                    teamList.innerHTML = '';
+                    currentTeams.forEach((team, index) => {
+                        const project = team.project || {};
+                        const projectTitle = project.title || 'Untitled Project';
+                        const initials = projectTitle.split(' ').map(w => w[0]).join('').substring(0, 2).toUpperCase();
+
+                        const li = document.createElement('li');
+                        li.className = 'team-item' + (index === 0 ? ' active' : '');
+                        li.dataset.projectId = project.id || team.project_id;
+                        li.innerHTML = `
+                            <div class="avatar" style="background: linear-gradient(135deg, ${getAvatarColor(initials)});">${initials}</div>
+                            <span>${projectTitle}</span>
+                        `;
+
+                        li.addEventListener('click', () => {
+                            selectTeam(team, project.id || team.project_id);
+                        });
+
+                        teamList.appendChild(li);
+                    });
+
+                    // Select first team
+                    if (currentTeams.length > 0) {
+                        const firstTeam = currentTeams[0];
+                        selectTeam(firstTeam, firstTeam.project?.id || firstTeam.project_id);
+                    }
+
+                } catch (e) {
+                    console.error('Error loading teams:', e);
+                    showEmptyState('Unable to load teams. Please refresh the page.');
+                }
+            }
+
+            function showEmptyState(message) {
+                const teamList = document.getElementById('team-list');
+                const chatArea = document.getElementById('chatArea');
+
+                if (teamList) {
+                    teamList.innerHTML = '<li style="text-align: center; padding: 2rem; color: var(--text-muted);">No teams</li>';
+                }
+
+                if (chatArea) {
+                    chatArea.innerHTML = `
+                        <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; padding: 2rem; text-align: center;">
+                            <div style="font-size: 4rem; margin-bottom: 1rem;">💬</div>
+                            <h3 style="color: var(--text-primary); margin-bottom: 0.5rem;">No Teams Yet</h3>
+                            <p style="color: var(--text-muted); margin-bottom: 1.5rem; max-width: 400px;">${message}</p>
+                            <div style="display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center;">
+                                <a href="projects.html" class="btn btn-primary">Create Project</a>
+                                <a href="projects.html" class="btn btn-secondary">Browse Projects</a>
+                            </div>
+                        </div>
+                    `;
+                }
+            }
+
+            function selectTeam(team, projectId) {
+                currentSelectedTeamId = projectId;
+                const project = team.project || {};
+                const projectTitle = project.title || 'Untitled Project';
+
+                // Update active state
+                const teamItems = document.querySelectorAll('.team-item');
+                teamItems.forEach(item => {
+                    if (item.dataset.projectId === projectId.toString()) {
+                        item.classList.add('active');
+                    } else {
+                        item.classList.remove('active');
+                    }
+                });
+
+                // Update chat header
+                const chatHeader = document.getElementById('chatHeader');
+                const chatTeamName = document.getElementById('chat-team-name');
+                const teamMembersAvatars = document.getElementById('teamMembersAvatars');
+                const messageInputArea = document.getElementById('messageInputArea');
+
+                if (chatTeamName) chatTeamName.textContent = projectTitle;
+
+                // Load team members (if available)
+                if (teamMembersAvatars) {
+                    teamMembersAvatars.innerHTML = '';
+                    // TODO: Load actual team members from API
+                    // For now, show placeholder
+                }
+
+                if (chatHeader) chatHeader.style.display = 'flex';
+                if (messageInputArea) messageInputArea.style.display = 'flex';
+
+                // Load messages for this team
+                loadTeamMessages(projectId);
+                setupMessageSending(projectId);
+            }
+
+            function loadTeamMessages(projectId) {
+                const messagesContainer = document.getElementById('messages-container');
+                if (!messagesContainer) return;
+
+                const messages = getTeamMessages(projectId);
+                messagesContainer.innerHTML = '';
+
+                if (messages.length === 0) {
+                    messagesContainer.innerHTML = `
+                        <div style="text-align: center; padding: 2rem; color: var(--text-muted);">
+                            <p>No messages yet. Start the conversation!</p>
+                        </div>
+                    `;
+                } else {
+                    messages.forEach(msg => {
+                        const messageDiv = document.createElement('div');
+                        const isSent = msg.sender_id === currentUser.id || msg.type === 'sent';
+                        messageDiv.classList.add('message', isSent ? 'sent' : 'received');
+
+                        const userInitial = isSent ?
+                            (currentUser.avatar || (currentUser.name || 'U')[0].toUpperCase()) :
+                            ((msg.sender_name || 'U')[0].toUpperCase());
+                        const userName = isSent ?
+                            (currentUser.name || 'You') :
+                            (msg.sender_name || 'Team Member');
+
+                        if (isSent) {
+                            messageDiv.innerHTML = `
+                                <div class="message-content">
+                                    <p>${msg.content || msg.message || ''}</p>
+                                    <span class="message-time">${formatTime(msg.timestamp)}</span>
+                                </div>
+                                <div class="avatar" style="background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));">${userInitial}</div>
+                            `;
+                        } else {
+                            messageDiv.innerHTML = `
+                                <div class="avatar" style="background: linear-gradient(135deg, ${getAvatarColor(userInitial)});">${userInitial}</div>
+                                <div class="message-content">
+                                    <span class="message-author">${userName}</span>
+                                    <p>${msg.content || msg.message || ''}</p>
+                                    <span class="message-time">${formatTime(msg.timestamp)}</span>
+                                </div>
+                            `;
+                        }
+                        messagesContainer.appendChild(messageDiv);
+                    });
+                }
+
+                messagesContainer.scrollTop = messagesContainer.scrollHeight;
+            }
+
+            function setupMessageSending(projectId) {
+                const messageInput = document.getElementById('teamMessageInput');
+                const sendBtn = document.getElementById('sendTeamMessageBtn');
+                const messagesContainer = document.getElementById('messages-container');
+
+                if (!messageInput || !sendBtn) return;
+
+                // Remove existing handlers
+                sendBtn.onclick = null;
+                messageInput.onkeypress = null;
+
+                const sendMessage = () => {
+                    const textInput = messageInput.value.trim();
+                    if (!textInput) return;
+
+                    // Remove placeholder if exists
+                    const placeholder = messagesContainer.querySelector('div[style*="text-align: center"]');
+                    if (placeholder) placeholder.remove();
+
+                    // Save message to localStorage
+                    const messageData = {
+                        content: textInput,
+                        sender_id: currentUser.id,
+                        sender_name: currentUser.name || currentUser.email,
+                        type: 'sent',
+                        project_id: projectId
+                    };
+                    saveTeamMessage(projectId, messageData);
+
+                    // Reload messages
+                    loadTeamMessages(projectId);
+
+                    // Clear input
+                    messageInput.value = '';
+                    messageInput.focus();
+
+                    // TODO: Send message via API when messaging API is implemented
+                };
+
+                sendBtn.onclick = (e) => {
+                    e.preventDefault();
+                    sendMessage();
+                };
+
+                messageInput.onkeypress = (e) => {
+                    if (e.key === 'Enter') {
+                        e.preventDefault();
+                        sendMessage();
+                    }
+                };
+            }
+
+            // Initialize
+            await loadTeams();
+        });
+    </script>
+</body>
+
+</html>

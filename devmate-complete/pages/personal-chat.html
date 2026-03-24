@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Chat - DevMate</title>
+    <meta name="description" content="Connect and chat individually with other developers on DevMate.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css?v=2">
+</head>
+
+<body>
+    <!-- Dashboard Layout -->
+    <div class="dashboard-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="../index.html" class="sidebar-logo">DevMate</a>
+            </div>
+
+            <nav class="sidebar-nav">
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="dashboard.html" class="nav-item-link">
+                            <span class="nav-icon">🏠</span>
+                            <span class="nav-text">Home</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="discover.html" class="nav-item-link">
+                            <span class="nav-icon">🔍</span>
+                            <span class="nav-text">Discover</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="projects.html" class="nav-item-link">
+                            <span class="nav-icon">💡</span>
+                            <span class="nav-text">Projects</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="teams.html" class="nav-item-link">
+                            <span class="nav-icon">👥</span>
+                            <span class="nav-text">Teams</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="team-chat.html" class="nav-item-link">
+                            <span class="nav-icon">💬</span>
+                            <span class="nav-text">Team Chat</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="personal-chat.html" class="nav-item-link">
+                            <span class="nav-icon">📱</span>
+                            <span class="nav-text">Personal Chat</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="events.html" class="nav-item-link">
+                            <span class="nav-icon">📅</span>
+                            <span class="nav-text">Events</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="resources.html" class="nav-item-link">
+                            <span class="nav-icon">📚</span>
+                            <span class="nav-text">Resources</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="profile.html" class="nav-item-link">
+                            <span class="nav-icon">👤</span>
+                            <span class="nav-text">Profile</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- User Profile Card -->
+            <div class="sidebar-profile">
+                <div class="profile-avatar-small">U</div>
+                <div class="profile-info-small">
+                    <div class="profile-name-small">Loading...</div>
+                    <div class="profile-college-small"></div>
+                </div>
+            </div>
+
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Coming Soon Section -->
+            <div
+                style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 80vh; padding: 2rem; width: 100%;">
+                <h1
+                    style="font-family: var(--font-heading); font-size: 3.5rem; font-weight: 700; color: var(--primary-color); margin-bottom: 1rem; text-align: center;">
+                    Coming Soon 🚀</h1>
+                <p
+                    style="font-family: var(--font-body); font-size: 1.2rem; color: var(--text-muted); margin-bottom: 2rem; text-align: center; max-width: 600px;">
+                    We're working hard to bring you the Personal Chat feature. Stay tuned for updates!</p>
+                <a href="dashboard.html"
+                    style="padding: 0.75rem 2rem; background-color: var(--primary-color); color: white; border-radius: 8px; text-decoration: none; font-weight: 500; font-family: var(--font-body); transition: all 0.3s ease;">←
+                    Back to Dashboard</a>
+            </div>
+            <ul id="contact-list">
+                <li class="contact-item active" data-contact-id="contact1">
+                    <div class="avatar" style="background: linear-gradient(135deg, #FF6B6B, #4ECDC4);">PS</div>
+                    <span>Priya Sharma</span>
+                </li>
+                <li class="contact-item" data-contact-id="contact2">
+                    <div class="avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">AP</div>
+                    <span>Arjun Patel</span>
+                </li>
+                <li class="contact-item" data-contact-id="contact3">
+                    <div class="avatar" style="background: linear-gradient(135deg, #FFD700, #FFA500);">AR</div>
+                    <span>Ananya Reddy</span>
+                </li>
+                <li class="contact-item" data-contact-id="contact4">
+                    <div class="avatar" style="background: linear-gradient(135deg, #4ECDC4, #C7F0BD);">RK</div>
+                    <span>Rohit Kumar</span>
+                </li>
+                <li class="contact-item" data-contact-id="contact5">
+                    <div class="avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">KN</div>
+                    <span>Kavya Nair</span>
+                </li>
+            </ul>
+    </div>
+
+    <!-- Chat Area -->
+    <div class="chat-area">
+        <div class="chat-header">
+            <h3 id="chat-contact-name" style="color: var(--text-primary);">Priya Sharma</h3>
+        </div>
+        <div class="messages-container" id="messages-container"
+            style="max-height: calc(100vh - 280px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--accent-primary) var(--bg-secondary); padding: 1rem;">
+            <!-- Messages will be loaded here -->
+            <div class="message received">
+                <div class="avatar" style="background: linear-gradient(135deg, #FF6B6B, #4ECDC4);">PS</div>
+                <div class="message-content">
+                    <span class="message-author">Priya Sharma</span>
+                    <p>Hey Marthanda, are you free to discuss the ML model integration for the study assistant project?
+                    </p>
+                    <span class="message-time">11:00 AM</span>
+                </div>
+            </div>
+            <div class="message sent">
+                <div class="message-content">
+                    <p>Hi Priya, yes, I am. I just finished setting up the environment. When works best for you?</p>
+                    <span class="message-time">11:05 AM</span>
+                </div>
+                <div class="avatar"
+                    style="background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));">M</div>
+            </div>
+        </div>
+        <div class="message-input-area">
+            <input type="text" placeholder="Type your message..." class="message-input">
+            <button class="btn btn-primary">Send</button>
+        </div>
+    </div>
+    </div>
+    </main>
+    </div>
+
+    <script src="../js/api.js?v=2"></script>
+    <script src="../js/app.js?v=2"></script>
+    <script>
+        function toggleNotifications() {
+            const dot = document.getElementById("notification-dot");
+            dot.style.display = dot.style.display === "none" ? "block" : "none";
+        }
+
+        document.addEventListener("DOMContentLoaded", async () => {
+            // Check if user has conversations/messages - show empty state for new users
+            let targetUserId = null;
+            try {
+                const urlParams = new URLSearchParams(window.location.search);
+                targetUserId = urlParams.get('userId');
+            } catch (e) {
+                console.log('Error parsing URL params:', e);
+            }
+
+            // Message storage using localStorage (like WhatsApp)
+            function getMessageKey(currentUserId, otherUserId) {
+                const ids = [parseInt(currentUserId), parseInt(otherUserId)].sort((a, b) => a - b);
+                return `devmate_messages_${ids[0]}_${ids[1]}`;
+            }
+
+            function saveMessage(currentUserId, otherUserId, messageData) {
+                try {
+                    const key = getMessageKey(currentUserId, otherUserId);
+                    const messages = getMessages(currentUserId, otherUserId);
+                    messages.push({
+                        ...messageData,
+                        timestamp: new Date().toISOString(),
+                        id: Date.now()
+                    });
+                    localStorage.setItem(key, JSON.stringify(messages));
+                    return messages;
+                } catch (e) {
+                    console.error('Error saving message:', e);
+                    return [];
+                }
+            }
+
+            function getMessages(currentUserId, otherUserId) {
+                try {
+                    const key = getMessageKey(currentUserId, otherUserId);
+                    const stored = localStorage.getItem(key);
+                    return stored ? JSON.parse(stored) : [];
+                } catch (e) {
+                    console.error('Error loading messages:', e);
+                    return [];
+                }
+            }
+
+            function formatTime(timestamp) {
+                if (!timestamp) return 'Just now';
+                const date = new Date(timestamp);
+                const now = new Date();
+                const diff = now - date;
+                const minutes = Math.floor(diff / 60000);
+                const hours = Math.floor(minutes / 60);
+                const days = Math.floor(hours / 24);
+
+                if (minutes < 1) return 'Just now';
+                if (minutes < 60) return `${minutes}m ago`;
+                if (hours < 24) return `${hours}h ago`;
+                if (days < 7) return `${days}d ago`;
+                return date.toLocaleDateString();
+            }
+
+            // Helper functions
+            function getAvatarColor(initials) {
+                const colors = [
+                    '#FF6B6B, #4ECDC4',
+                    '#667eea, #764ba2',
+                    '#FFD700, #FFA500',
+                    '#4ECDC4, #C7F0BD',
+                    '#f093fb, #f5576c',
+                    '#4facfe, #00f2fe',
+                    '#fa709a, #fee140',
+                    '#30cfd0, #330867'
+                ];
+                const index = initials.charCodeAt(0) % colors.length;
+                return colors[index];
+            }
+
+            function openConversationWithUser(user, userId, currentUserId) {
+                // Always get fresh references in case DOM was recreated
+                const chatContactName = document.getElementById("chat-contact-name");
+                const messagesContainer = document.getElementById("messages-container");
+
+                if (!chatContactName || !messagesContainer) {
+                    console.error('Chat elements not found. Chat area might need to be initialized.');
+                    return;
+                }
+
+                chatContactName.textContent = user.name || user.email;
+
+                // Load messages from localStorage
+                const messages = getMessages(currentUserId, userId);
+                messagesContainer.innerHTML = '';
+
+                if (messages.length === 0) {
+                    // Show placeholder if no messages yet
+                    const placeholder = document.createElement('div');
+                    placeholder.style.cssText = 'text-align: center; padding: 2rem; color: var(--text-muted);';
+                    placeholder.innerHTML = `
+                        <p>No messages yet. Start the conversation!</p>
+                    `;
+                    messagesContainer.appendChild(placeholder);
+                } else {
+                    // Display all messages
+                    messages.forEach(msg => {
+                        const messageDiv = document.createElement('div');
+                        messageDiv.classList.add('message', msg.type || (msg.sender_id === currentUserId ? 'sent' : 'received'));
+
+                        const isSent = msg.type === 'sent' || msg.sender_id === currentUserId;
+                        const userInitial = isSent ?
+                            (window.__currentUser && (window.__currentUser.avatar || window.__currentUser.name || 'U')[0].toUpperCase()) :
+                            ((user.avatar || user.name || 'U')[0].toUpperCase());
+                        const userName = isSent ?
+                            (window.__currentUser && window.__currentUser.name) || 'You' :
+                            (user.name || user.email);
+
+                        if (isSent) {
+                            messageDiv.innerHTML = `
+                                <div class="message-content">
+                                    <p>${msg.content || msg.message || ''}</p>
+                                    <span class="message-time">${formatTime(msg.timestamp)}</span>
+                                </div>
+                                <div class="avatar" style="background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));">${userInitial}</div>
+                            `;
+                        } else {
+                            messageDiv.innerHTML = `
+                                <div class="avatar" style="background: linear-gradient(135deg, ${getAvatarColor(userInitial)});">${userInitial}</div>
+                                <div class="message-content">
+                                    <span class="message-author">${userName}</span>
+                                    <p>${msg.content || msg.message || ''}</p>
+                                    <span class="message-time">${formatTime(msg.timestamp)}</span>
+                                </div>
+                            `;
+                        }
+                        messagesContainer.appendChild(messageDiv);
+                    });
+                }
+
+                messagesContainer.scrollTop = messagesContainer.scrollHeight;
+
+                // Make sure message input area is visible
+                const messageInputArea = document.querySelector('.message-input-area');
+                if (messageInputArea) {
+                    messageInputArea.style.display = 'flex';
+                }
+            }
+
+            let currentUser = null;
+            let currentContacts = {}; // Store user objects by ID
+
+            // Reset state on page load (important for navigation vs refresh)
+            function resetChatState() {
+                const contactList = document.getElementById('contact-list');
+                const messagesContainer = document.getElementById("messages-container");
+                const chatContactName = document.getElementById("chat-contact-name");
+                const messageInputArea = document.querySelector('.message-input-area');
+
+                // Clear contact list
+                if (contactList) {
+                    contactList.innerHTML = '';
+                }
+
+                // Clear messages
+                if (messagesContainer) {
+                    messagesContainer.innerHTML = '';
+                }
+
+                // Reset chat header
+                if (chatContactName) {
+                    chatContactName.textContent = '';
+                }
+
+                // Reset input
+                if (messageInputArea) {
+                    const input = messageInputArea.querySelector('.message-input');
+                    if (input) input.value = '';
+                }
+
+                // Reset global state
+                window.__currentConversationUserId = null;
+                window.__currentTargetUser = null;
+            }
+
+            try {
+                // Reset state first (important for navigation)
+                resetChatState();
+                currentContacts = {}; // Clear contacts cache
+
+                currentUser = await DevMateAPI.auth.getCurrentUser();
+                if (currentUser) {
+                    window.__currentUser = currentUser;
+                    const contactList = document.getElementById('contact-list');
+                    const messagesContainer = document.getElementById("messages-container");
+                    const chatContactName = document.getElementById("chat-contact-name");
+
+                    // Ensure chat area structure is correct (in case it was replaced with empty state)
+                    const chatArea = document.querySelector('.chat-area');
+                    if (chatArea && !chatArea.querySelector('.chat-header')) {
+                        chatArea.innerHTML = `
+                            <div class="chat-header">
+                                <h3 id="chat-contact-name"></h3>
+                            </div>
+                            <div class="messages-container" id="messages-container"></div>
+                            <div class="message-input-area">
+                                <input type="text" class="message-input" placeholder="Type a message...">
+                                <button class="btn btn-primary">Send</button>
+                            </div>
+                        `;
+                    }
+
+                    // Load contacts from localStorage (users you've messaged)
+                    function loadContactsFromStorage() {
+                        if (!contactList || !currentUser) return [];
+
+                        const contacts = [];
+                        const keys = Object.keys(localStorage);
+                        const currentUserId = currentUser.id;
+                        const seenIds = new Set(); // Prevent duplicates
+
+                        keys.forEach(key => {
+                            if (key.startsWith(`devmate_messages_`)) {
+                                const parts = key.replace('devmate_messages_', '').split('_');
+                                if (parts.length === 2) {
+                                    const id1 = parseInt(parts[0]);
+                                    const id2 = parseInt(parts[1]);
+                                    const otherId = id1 === currentUserId ? id2 : (id2 === currentUserId ? id1 : null);
+
+                                    if (otherId && otherId !== currentUserId && !seenIds.has(otherId)) {
+                                        seenIds.add(otherId);
+                                        const messages = getMessages(currentUserId, otherId);
+                                        if (messages.length > 0 && !contacts.find(c => c.id === otherId)) {
+                                            // Get last message for preview
+                                            const lastMessage = messages[messages.length - 1];
+                                            contacts.push({
+                                                id: otherId,
+                                                lastMessage: lastMessage.content || lastMessage.message,
+                                                lastMessageTime: lastMessage.timestamp,
+                                                messageCount: messages.length
+                                            });
+                                        }
+                                    }
+                                }
+                            }
+                        });
+
+                        return contacts.sort((a, b) => new Date(b.lastMessageTime) - new Date(a.lastMessageTime));
+                    }
+
+                    // Load contacts from storage (users you've messaged) FIRST
+                    const storedContacts = loadContactsFromStorage();
+
+                    // If targetUserId is provided, fetch that user and add to contacts if not already there
+                    let targetUser = null;
+                    if (targetUserId) {
+                        try {
+                            targetUser = await DevMateAPI.users.getById(targetUserId);
+                            if (targetUser) {
+                                currentContacts[targetUserId] = targetUser;
+                                // Check if this user is already in storedContacts
+                                if (!storedContacts.find(c => c.id === parseInt(targetUserId))) {
+                                    // Add to storedContacts (will be shown even if no messages yet)
+                                    storedContacts.unshift({
+                                        id: parseInt(targetUserId),
+                                        lastMessage: '',
+                                        lastMessageTime: new Date().toISOString(),
+                                        messageCount: 0
+                                    });
+                                }
+                            }
+                        } catch (e) {
+                            console.error('Error loading target user:', e);
+                            // Continue without target user
+                        }
+                    }
+
+                    if (storedContacts.length > 0) {
+                        // Fetch user info for each contact
+                        const contactPromises = storedContacts.map(async (contact) => {
+                            try {
+                                if (!currentContacts[contact.id]) {
+                                    currentContacts[contact.id] = await DevMateAPI.users.getById(contact.id);
+                                }
+                                return contact;
+                            } catch (e) {
+                                console.error(`Error loading contact ${contact.id}:`, e);
+                                return null;
+                            }
+                        });
+
+                        await Promise.all(contactPromises);
+
+                        // Render contacts - clear list first
+                        contactList.innerHTML = '';
+                        storedContacts.forEach((contact, index) => {
+                            if (!currentContacts[contact.id]) return;
+                            const user = currentContacts[contact.id];
+                            const initial = (user.avatar || user.avatar_url || (user.name || user.email || 'U')[0]).toString().toUpperCase();
+                            const li = document.createElement('li');
+                            // Make targetUserId active if provided, otherwise first contact
+                            const isActive = targetUserId ?
+                                (contact.id === parseInt(targetUserId)) :
+                                (index === 0);
+                            li.className = 'contact-item' + (isActive ? ' active' : '');
+                            li.dataset.contactId = `user-${contact.id}`;
+                            li.dataset.userId = contact.id.toString();
+                            li.innerHTML = `
+                                <div class="avatar" style="background: linear-gradient(135deg, ${getAvatarColor(initial)});">${initial}</div>
+                                <span>${user.name || user.email}</span>
+                            `;
+
+                            li.addEventListener('click', async () => {
+                                const userId = li.dataset.userId;
+                                const allContacts = contactList.querySelectorAll('.contact-item');
+                                allContacts.forEach(i => i.classList.remove("active"));
+                                li.classList.add("active");
+                                openConversationWithUser(user, userId, currentUser.id);
+                                window.__currentConversationUserId = userId;
+                                window.__currentTargetUser = user;
+                                setupMessageSending(currentUser.id, userId);
+                            });
+
+                            contactList.appendChild(li);
+                        });
+
+                        // Open conversation - targetUserId takes priority, otherwise first contact
+                        const userIdToOpen = targetUserId ? parseInt(targetUserId) : storedContacts[0].id;
+                        const userToOpen = currentContacts[userIdToOpen];
+
+                        if (userToOpen) {
+                            openConversationWithUser(userToOpen, userIdToOpen, currentUser.id);
+                            window.__currentConversationUserId = userIdToOpen;
+                            window.__currentTargetUser = userToOpen;
+                            setupMessageSending(currentUser.id, userIdToOpen);
+                        }
+                    } else {
+                        // No contacts - show empty state
+                        if (contactList && contactList.children.length === 0) {
+                            const chatArea = document.querySelector('.chat-area');
+                            if (chatArea) {
+                                chatArea.innerHTML = `
+                                    <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; padding: 2rem; text-align: center;">
+                                        <div style="font-size: 4rem; margin-bottom: 1rem;">💬</div>
+                                        <h3 style="color: var(--text-primary); margin-bottom: 0.5rem;">No Previous Messages Available</h3>
+                                        <p style="color: var(--text-muted); margin-bottom: 1.5rem; max-width: 400px;">Start a conversation by connecting with other developers. Browse profiles and send messages to start collaborating.</p>
+                                        <div style="display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center;">
+                                            <a href="discover.html" class="btn btn-primary">Discover People</a>
+                                            <a href="projects.html" class="btn btn-secondary">Browse Projects</a>
+                                        </div>
+                                    </div>
+                                `;
+                            }
+                        }
+                        return;
+                    }
+                } else {
+                    // Not authenticated - show empty state
+                    const chatArea = document.querySelector('.chat-area');
+                    if (chatArea) {
+                        chatArea.innerHTML = `
+                            <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; padding: 2rem; text-align: center;">
+                                <div style="font-size: 4rem; margin-bottom: 1rem;">💬</div>
+                                <h3 style="color: var(--text-primary); margin-bottom: 0.5rem;">No Previous Messages Available</h3>
+                                <p style="color: var(--text-muted); margin-bottom: 1.5rem; max-width: 400px;">Please log in to start messaging.</p>
+                                <a href="dashboard.html" class="btn btn-primary">Go to Dashboard</a>
+                            </div>
+                        `;
+                    }
+                }
+            } catch (e) {
+                console.log('Not authenticated or error:', e);
+            }
+
+            // Function to add contact to contact list dynamically
+            function addContactToList(user, userId, makeActive = false) {
+                const contactList = document.getElementById('contact-list');
+                if (!contactList) return;
+
+                // Check if contact already exists
+                const existingContacts = contactList.querySelectorAll('.contact-item');
+                let contactExists = false;
+                existingContacts.forEach(item => {
+                    if (item.dataset.userId === userId.toString()) {
+                        contactExists = true;
+                        if (makeActive) {
+                            existingContacts.forEach(i => i.classList.remove("active"));
+                            item.classList.add("active");
+                        }
+                    }
+                });
+
+                if (!contactExists && user) {
+                    // Create new contact item
+                    const initial = (user.avatar || user.avatar_url || (user.name || user.email || 'U')[0]).toString().toUpperCase();
+                    const li = document.createElement('li');
+                    li.className = 'contact-item' + (makeActive ? ' active' : '');
+                    li.dataset.contactId = `user-${userId}`;
+                    li.dataset.userId = userId.toString();
+                    li.innerHTML = `
+                        <div class="avatar" style="background: linear-gradient(135deg, ${getAvatarColor(initial)});">${initial}</div>
+                        <span>${user.name || user.email}</span>
+                    `;
+
+                    // Remove active from all existing contacts if making this active
+                    if (makeActive) {
+                        existingContacts.forEach(i => i.classList.remove("active"));
+                    }
+
+                    // Set up click handler
+                    li.addEventListener('click', async () => {
+                        const allContacts = contactList.querySelectorAll('.contact-item');
+                        allContacts.forEach(i => i.classList.remove("active"));
+                        li.classList.add("active");
+
+                        if (!currentContacts[userId]) {
+                            try {
+                                currentContacts[userId] = await DevMateAPI.users.getById(userId);
+                            } catch (e) {
+                                console.error('Error loading user:', e);
+                                return;
+                            }
+                        }
+
+                        openConversationWithUser(currentContacts[userId], userId, currentUser.id);
+                        window.__currentConversationUserId = userId;
+                        window.__currentTargetUser = currentContacts[userId];
+                        setupMessageSending(currentUser.id, userId);
+                    });
+
+                    // Add at the top of the list
+                    contactList.insertBefore(li, contactList.firstChild);
+
+                    // Remove empty state if exists
+                    const chatArea = document.querySelector('.chat-area');
+                    if (chatArea && chatArea.innerHTML.includes('No Previous Messages Available')) {
+                        chatArea.innerHTML = `
+                            <div class="chat-header">
+                                <h3 id="chat-contact-name"></h3>
+                            </div>
+                            <div class="messages-container" id="messages-container"></div>
+                            <div class="message-input-area">
+                                <input type="text" class="message-input" placeholder="Type a message...">
+                                <button class="btn btn-primary">Send</button>
+                            </div>
+                        `;
+                    }
+                }
+            }
+
+            // Function to set up message sending for a conversation
+            function setupMessageSending(currentUserId, otherUserId) {
+                setTimeout(() => {
+                    const messageInputArea = document.querySelector('.message-input-area');
+                    const msgInput = messageInputArea ? messageInputArea.querySelector('.message-input') : null;
+                    const sendBtn = messageInputArea ? messageInputArea.querySelector('.btn') : null;
+                    const messagesContainer = document.getElementById("messages-container");
+
+                    if (messageInputArea) {
+                        messageInputArea.style.display = 'flex';
+                    }
+
+                    if (sendBtn && msgInput) {
+                        // Clear existing handlers
+                        sendBtn.onclick = null;
+                        msgInput.onkeypress = null;
+
+                        const sendMessage = async () => {
+                            const textInput = msgInput.value.trim();
+                            if (!textInput) return;
+
+                            // Remove placeholder if exists
+                            const placeholder = messagesContainer.querySelector('div[style*="text-align: center"]');
+                            if (placeholder) placeholder.remove();
+
+                            // Save message to localStorage
+                            const messageData = {
+                                content: textInput,
+                                sender_id: currentUserId,
+                                recipient_id: otherUserId,
+                                type: 'sent'
+                            };
+                            saveMessage(currentUserId, otherUserId, messageData);
+
+                            // Add contact to list if this is the first message
+                            const targetUser = window.__currentTargetUser || currentContacts[otherUserId];
+                            if (targetUser) {
+                                // Check if contact exists in list
+                                const contactList = document.getElementById('contact-list');
+                                const existingContacts = contactList ? contactList.querySelectorAll('.contact-item') : [];
+                                let contactExists = false;
+                                existingContacts.forEach(item => {
+                                    if (item.dataset.userId === otherUserId.toString()) {
+                                        contactExists = true;
+                                    }
+                                });
+
+                                if (!contactExists) {
+                                    addContactToList(targetUser, otherUserId, false);
+                                }
+
+                                // Reload conversation to show the new message
+                                openConversationWithUser(targetUser, otherUserId, currentUserId);
+                            }
+
+                            // Clear input
+                            msgInput.value = '';
+                            msgInput.focus();
+
+                            // TODO: Send message via API when messaging API is implemented
+                            // await DevMateAPI.messages.send({ recipient_id: otherUserId, content: textInput });
+                        };
+
+                        sendBtn.onclick = (e) => {
+                            e.preventDefault();
+                            sendMessage();
+                        };
+                        msgInput.onkeypress = (e) => {
+                            if (e.key === 'Enter') {
+                                e.preventDefault();
+                                sendMessage();
+                            }
+                        };
+                    }
+                }, 100);
+            }
+        });
+    </script>
+</body>
+
+</html>

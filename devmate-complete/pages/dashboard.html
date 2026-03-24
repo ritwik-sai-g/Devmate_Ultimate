@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - DevMate</title>
+    <meta name="description" content="Your personalized dashboard for DevMate.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css?v=2">
+</head>
+
+<body>
+    <!-- Dashboard Layout -->
+    <div class="dashboard-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="../index.html" class="sidebar-logo">DevMate</a>
+            </div>
+
+            <nav class="sidebar-nav">
+                <ul class="nav-menu">
+                    <li class="nav-item active">
+                        <a href="dashboard.html" class="nav-item-link">
+                            <span class="nav-icon">🏠</span>
+                            <span class="nav-text">Home</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="discover.html" class="nav-item-link">
+                            <span class="nav-icon">🔍</span>
+                            <span class="nav-text">Discover</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="projects.html" class="nav-item-link">
+                            <span class="nav-icon">💡</span>
+                            <span class="nav-text">Projects</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="teams.html" class="nav-item-link">
+                            <span class="nav-icon">👥</span>
+                            <span class="nav-text">Teams</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="team-chat.html" class="nav-item-link">
+                            <span class="nav-icon">💬</span>
+                            <span class="nav-text">Team Chat</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="personal-chat.html" class="nav-item-link">
+                            <span class="nav-icon">📱</span>
+                            <span class="nav-text">Personal Chat</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="events.html" class="nav-item-link">
+                            <span class="nav-icon">📅</span>
+                            <span class="nav-text">Events</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="resources.html" class="nav-item-link">
+                            <span class="nav-icon">📚</span>
+                            <span class="nav-text">Resources</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="profile.html" class="nav-item-link">
+                            <span class="nav-icon">👤</span>
+                            <span class="nav-text">Profile</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- User Profile Card -->
+            <div class="sidebar-profile">
+                <div class="profile-avatar-small">U</div>
+                <div class="profile-info-small">
+                    <div class="profile-name-small">Ritwik</div>
+                    <div class="profile-college-small"></div>
+                </div>
+            </div>
+
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content" id="mainContent">
+            <!-- Header Bar -->
+            <header class="content-header">
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Search projects, people, or teams...">
+                </div>
+                <div class="header-actions">
+                    <div class="notification-container">
+                        <button class="notification-bell" id="notificationBell">
+                            🔔
+                            <span class="notification-dot" id="notificationDot"></span>
+                        </button>
+                        <div class="notification-dropdown" id="notificationDropdown">
+                            <div class="notification-header">Notifications</div>
+                            <div class="notification-item">
+                                <span class="notification-text">New message from Priya Sharma</span>
+                                <span class="notification-time">2 min ago</span>
+                            </div>
+                            <div class="notification-item">
+                                <span class="notification-text">Your team "AI Study Assistant" has an update</span>
+                                <span class="notification-time">5 min ago</span>
+                            </div>
+                            <div class="notification-item">
+                                <span class="notification-text">Hackathon registration closes tomorrow!</span>
+                                <span class="notification-time">1 hour ago</span>
+                            </div>
+                            <div class="notification-item">
+                                <span class="notification-text">Arjun Patel invited you to join "Smart Home"
+                                    project</span>
+                                <span class="notification-time">2 hours ago</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="profile.html" class="profile-avatar">M</a>
+                </div>
+            </header>
+
+            <!-- Welcome Message -->
+            <div class="welcome-section">
+                <h1 class="welcome-title">Welcome back! 👋</h1>
+            </div>
+
+            <!-- Recommended Projects Section -->
+            <section class="recommended-section">
+                <h2 class="section-title">Recommended for You</h2>
+                <div class="horizontal-scroll-container">
+                    <div class="project-cards-horizontal" id="recommendedProjectsContainer">
+                        <!-- Projects will be dynamically loaded here -->
+                        <div class="loading-state" style="text-align: center; padding: 2rem; color: var(--text-muted);">
+                            Loading recommended projects...
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dashboard Grid -->
+            <div class="dashboard-grid">
+                <section class="dashboard-card">
+                    <h2 class="section-title">Recent Activity</h2>
+                    <ul class="activity-list">
+                        <li>Priya Sharma commented on "AI-Powered Study Assistant" project.</li>
+                        <li>You joined the "Sustainable Campus App" team.</li>
+                        <li>Arjun Patel uploaded a new resource to "Blockchain Voting System".</li>
+                        <li>Kavya Nair completed a task in "Personal Finance Tracker".</li>
+                        <li>New project "Gesture Control Interface" was posted.</li>
+                    </ul>
+                </section>
+
+                <section class="dashboard-card">
+                    <h2 class="section-title">Quick Stats</h2>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">5</div>
+                            <div class="stat-label">Active Projects</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">12</div>
+                            <div class="stat-label">Team Members</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">3</div>
+                            <div class="stat-label">Completed</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">8</div>
+                            <div class="stat-label">Messages</div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Project Modal -->
+    <div class="modal-overlay" id="projectModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProjectModal()">×</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Project details will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/api.js?v=2"></script>
+    <script src="../js/app.js?v=2"></script>
+    <script>
+        // Ensure sidebar is updated with current user
+        document.addEventListener('DOMContentLoaded', function () {
+            // Wait for API to be ready, then update sidebar
+            setTimeout(async () => {
+                if (window.populateSidebarFromAuth) {
+                    await populateSidebarFromAuth();
+                }
+            }, 500);
+        });
+
+        // Sidebar is fixed open; collapse/expand removed across app
+
+        // Notification dropdown functionality with join requests
+        const notificationBell = document.getElementById('notificationBell');
+        const notificationDropdown = document.getElementById('notificationDropdown');
+        const notificationDot = document.getElementById('notificationDot');
+
+        // Load and display join requests
+        async function loadJoinRequestNotifications() {
+            if (!window.DevMateAPI || !window.DevMateAPI.auth || !window.DevMateAPI.projects) {
+                console.log('API not available for notifications');
+                return;
+            }
+
+            try {
+                const currentUser = await window.DevMateAPI.auth.getCurrentUser();
+                if (!currentUser) {
+                    console.log('User not authenticated, skipping notifications');
+                    if (notificationDot) notificationDot.style.display = 'none';
+                    return;
+                }
+
+                console.log('Loading join requests for creator:', currentUser.id);
+
+                // Use the dedicated endpoint to get all pending requests for my projects
+                if (window.DevMateAPI.projects.getPendingJoinRequestsForMe) {
+                    const response = await window.DevMateAPI.projects.getPendingJoinRequestsForMe();
+                    console.log('Join requests response:', response);
+
+                    if (response && response.requests) {
+                        console.log(`Found ${response.requests.length} pending join requests`);
+                        updateNotificationUI(response.requests);
+                    } else {
+                        console.log('No join requests found');
+                        updateNotificationUI([]);
+                    }
+                } else {
+                    // Fallback: Get all projects created by user and check each one
+                    console.log('Using fallback method to load join requests');
+                    const myProjects = await window.DevMateAPI.projects.getByUser(currentUser.id, {});
+
+                    if (!myProjects || !myProjects.projects || myProjects.projects.length === 0) {
+                        console.log('No projects found for user');
+                        updateNotificationUI([]);
+                        return;
+                    }
+
+                    console.log(`Found ${myProjects.projects.length} projects created by user`);
+
+                    // Get all pending join requests for user's projects
+                    let allRequests = [];
+                    for (const project of myProjects.projects) {
+                        try {
+                            const requests = await window.DevMateAPI.projects.getJoinRequests(project.id, 'pending');
+                            if (requests && requests.requests) {
+                                requests.requests.forEach(req => {
+                                    req.project_title = project.title;
+                                    req.project_id = project.id;
+                                });
+                                allRequests.push(...requests.requests);
+                            }
+                        } catch (e) {
+                            console.log('Could not load requests for project:', project.id, e);
+                        }
+                    }
+
+                    console.log(`Total join requests found: ${allRequests.length}`);
+                    updateNotificationUI(allRequests);
+                }
+            } catch (e) {
+                console.error('Error loading join requests:', e);
+                if (notificationDot) notificationDot.style.display = 'none';
+            }
+        }
+
+        function updateNotificationUI(requests) {
+            if (!notificationDropdown) return;
+
+            const notificationHeader = notificationDropdown.querySelector('.notification-header');
+            if (!notificationHeader) return;
+
+            // Update notification dot
+            if (notificationDot) {
+                notificationDot.style.display = requests.length > 0 ? 'block' : 'none';
+            }
+
+            // Clear existing items (except header)
+            const existingItems = notificationDropdown.querySelectorAll('.notification-item');
+            existingItems.forEach(item => item.remove());
+
+            if (requests.length === 0) {
+                const emptyItem = document.createElement('div');
+                emptyItem.className = 'notification-item';
+                emptyItem.style.padding = '1rem';
+                emptyItem.style.textAlign = 'center';
+                emptyItem.style.color = 'var(--text-muted)';
+                emptyItem.textContent = 'No new notifications';
+                notificationDropdown.appendChild(emptyItem);
+                return;
+            }
+
+            // Add join request items
+            requests.forEach(request => {
+                const item = document.createElement('div');
+                item.className = 'notification-item join-request-item';
+                item.dataset.requestId = request.id;
+                item.dataset.userId = request.user_id;
+
+                const userName = request.user?.name || 'Unknown User';
+                const projectTitle = request.project_title || 'Project';
+                const timeAgo = formatTimeAgo(request.created_at);
+
+                item.innerHTML = `
+                    <div style="display: flex; flex-direction: column; gap: 0.25rem; flex: 1;">
+                        <span class="notification-text">
+                            <strong>${userName}</strong> wants to join <strong>${projectTitle}</strong>
+                        </span>
+                        <span class="notification-time">${timeAgo}</span>
+                    </div>
+                    <div style="display: flex; gap: 0.5rem; margin-top: 0.5rem;">
+                        <button class="btn btn-sm btn-secondary" onclick="viewRequesterProfile(${request.user_id}, event)" style="font-size: 0.75rem; padding: 0.25rem 0.5rem;">View Profile</button>
+                        <button class="btn btn-sm btn-success" onclick="acceptJoinRequest(${request.id}, event)" style="font-size: 0.75rem; padding: 0.25rem 0.5rem;">Accept</button>
+                        <button class="btn btn-sm btn-danger" onclick="rejectJoinRequest(${request.id}, event)" style="font-size: 0.75rem; padding: 0.25rem 0.5rem;">Reject</button>
+                    </div>
+                `;
+                notificationDropdown.appendChild(item);
+            });
+        }
+
+        function formatTimeAgo(timestamp) {
+            if (!timestamp) return 'Just now';
+            const date = new Date(timestamp);
+            const now = new Date();
+            const diff = now - date;
+            const minutes = Math.floor(diff / 60000);
+            const hours = Math.floor(minutes / 60);
+            const days = Math.floor(hours / 24);
+
+            if (minutes < 1) return 'Just now';
+            if (minutes < 60) return `${minutes}m ago`;
+            if (hours < 24) return `${hours}h ago`;
+            if (days < 7) return `${days}d ago`;
+            return date.toLocaleDateString();
+        }
+
+        // Make functions globally accessible
+        window.viewRequesterProfile = async function (userId, event) {
+            if (event) event.stopPropagation();
+            window.location.href = `profile.html?id=${userId}`;
+        };
+
+        window.acceptJoinRequest = async function (requestId, event) {
+            if (event) event.stopPropagation();
+
+            if (!window.DevMateAPI || !window.DevMateAPI.projects) {
+                alert('API not available');
+                return;
+            }
+
+            try {
+                const response = await window.DevMateAPI.projects.acceptJoinRequest(requestId);
+                if (response && response.message) {
+                    alert('Join request accepted successfully!');
+                    await loadJoinRequestNotifications();
+                    // Reload page to update teams
+                    setTimeout(() => location.reload(), 1000);
+                }
+            } catch (error) {
+                console.error('Error accepting request:', error);
+                alert('Failed to accept request: ' + (error.message || 'Unknown error'));
+            }
+        };
+
+        window.rejectJoinRequest = async function (requestId, event) {
+            if (event) event.stopPropagation();
+
+            if (!window.DevMateAPI || !window.DevMateAPI.projects) {
+                alert('API not available');
+                return;
+            }
+
+            if (!confirm('Are you sure you want to reject this join request?')) {
+                return;
+            }
+
+            try {
+                const response = await window.DevMateAPI.projects.rejectJoinRequest(requestId);
+                if (response && response.message) {
+                    alert('Join request rejected.');
+                    await loadJoinRequestNotifications();
+                }
+            } catch (error) {
+                console.error('Error rejecting request:', error);
+                alert('Failed to reject request: ' + (error.message || 'Unknown error'));
+            }
+        };
+
+        notificationBell.addEventListener('click', (e) => {
+            e.stopPropagation();
+            notificationDropdown.classList.toggle('show');
+            // Load requests when dropdown opens
+            if (notificationDropdown.classList.contains('show')) {
+                loadJoinRequestNotifications();
+            }
+        });
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!notificationBell.contains(e.target) && !notificationDropdown.contains(e.target)) {
+                notificationDropdown.classList.remove('show');
+            }
+        });
+
+        // Load notifications on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(loadJoinRequestNotifications, 1000);
+            // Refresh notifications every 30 seconds
+            setInterval(loadJoinRequestNotifications, 30000);
+        });
+
+        // Project modal functionality
+        const projectData = {
+            'ai-study-assistant': {
+                title: 'AI-Powered Study Assistant',
+                description: 'This innovative project aims to revolutionize the way students approach learning by leveraging artificial intelligence and machine learning technologies. The system will analyze individual learning patterns, identify knowledge gaps, and provide personalized study recommendations.\n\nKey features include adaptive learning algorithms, progress tracking, intelligent content curation, and collaborative study group formation. The platform will integrate with existing educational resources and provide real-time feedback to help students optimize their learning strategies.\n\nThe project combines cutting-edge AI research with practical educational applications, making it an excellent opportunity for students interested in both technology and education.',
+                skills: ['Machine Learning', 'Flutter', 'Python', 'TensorFlow', 'Firebase'],
+                members: [
+                    { name: 'Priya Sharma', avatar: 'P', role: 'ML Engineer' },
+                    { name: 'Arjun Patel', avatar: 'A', role: 'Mobile Developer' },
+                    { name: 'Ananya Reddy', avatar: 'An', role: 'UI/UX Designer' }
+                ]
+            },
+            'sustainable-campus': {
+                title: 'Sustainable Campus App',
+                description: 'A comprehensive mobile application designed to promote environmental consciousness and sustainable practices within college campuses. The app will serve as a central hub for eco-friendly initiatives, resource management, and community engagement.\n\nFeatures include carbon footprint tracking, waste management optimization, energy consumption monitoring, sustainable transportation coordination, and green event organization. Students can participate in challenges, earn eco-points, and contribute to campus-wide sustainability goals.\n\nThis project addresses the growing need for environmental awareness in educational institutions and provides practical tools for creating positive environmental impact.',
+                skills: ['UI/UX Design', 'Backend Development', 'Mobile Development', 'React Native', 'Node.js'],
+                members: [
+                    { name: 'Kavya Nair', avatar: 'K', role: 'Full Stack Developer' },
+                    { name: 'Rohit Kumar', avatar: 'R', role: 'Backend Developer' },
+                    { name: 'Sneha Patel', avatar: 'S', role: 'UI/UX Designer' },
+                    { name: 'Vikram Singh', avatar: 'V', role: 'Mobile Developer' }
+                ]
+            },
+            'blockchain-voting': {
+                title: 'Blockchain Voting System',
+                description: 'A revolutionary voting system built on blockchain technology to ensure transparency, security, and immutability in electoral processes. This project addresses critical issues in traditional voting systems by leveraging decentralized ledger technology.\n\nThe system features smart contract-based vote recording, cryptographic security measures, real-time result verification, and complete audit trails. Voters can cast their ballots securely while maintaining anonymity, and results can be verified by any participant in the network.\n\nThis project is particularly relevant for student government elections, organizational decision-making, and as a proof-of-concept for larger democratic processes.',
+                skills: ['Blockchain', 'Smart Contracts', 'Solidity', 'Web3.js', 'Ethereum'],
+                members: [
+                    { name: 'Ananya Reddy', avatar: 'An', role: 'Blockchain Developer' },
+                    { name: 'Rohit Kumar', avatar: 'R', role: 'Smart Contract Developer' }
+                ]
+            },
+            'smart-home': {
+                title: 'Smart Home Automation',
+                description: 'An intelligent home automation system that integrates IoT sensors, machine learning algorithms, and user-friendly interfaces to create a seamless smart living experience. The system learns from user behavior patterns and automatically adjusts home settings for optimal comfort and energy efficiency.\n\nKey components include automated lighting and climate control, security monitoring, energy usage optimization, voice command integration, and mobile app control. The system can predict user needs and make proactive adjustments to home settings.\n\nThis project combines hardware and software development, making it ideal for students interested in IoT, embedded systems, and practical technology applications.',
+                skills: ['IoT', 'Embedded Systems', 'Arduino', 'Raspberry Pi', 'Mobile Development'],
+                members: [
+                    { name: 'Vikram Singh', avatar: 'V', role: 'IoT Developer' },
+                    { name: 'Priya Sharma', avatar: 'P', role: 'Mobile Developer' },
+                    { name: 'Arjun Patel', avatar: 'A', role: 'Hardware Engineer' }
+                ]
+            }
+        };
+
+        function openProjectModal(projectId) {
+            const project = projectData[projectId];
+            if (!project) return;
+
+            const modalBody = document.getElementById('modalBody');
+            modalBody.innerHTML = `
+                <h2 class="modal-title">${project.title}</h2>
+                <div class="modal-description">
+                    ${project.description.split('\n\n').map(paragraph => `<p>${paragraph}</p>`).join('')}
+                </div>
+                <div class="modal-skills">
+                    <h3>Required Skills</h3>
+                    <div class="skills-list">
+                        ${project.skills.map(skill => `<span class="skill-tag">${skill}</span>`).join('')}
+                    </div>
+                </div>
+                <div class="modal-team">
+                    <h3>Current Team Members</h3>
+                    <div class="team-members">
+                        ${project.members.map(member => `
+                            <div class="team-member">
+                                <div class="member-avatar">${member.avatar}</div>
+                                <div class="member-info">
+                                    <div class="member-name">${member.name}</div>
+                                    <div class="member-role">${member.role}</div>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+                <div class="modal-actions">
+                    <button class="btn btn-primary">Request to Join Team</button>
+                    <button class="btn btn-secondary" onclick="closeProjectModal()">Close</button>
+                </div>
+            `;
+
+            document.getElementById('projectModal').classList.add('show');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeProjectModal() {
+            document.getElementById('projectModal').classList.remove('show');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('projectModal').addEventListener('click', (e) => {
+            if (e.target.classList.contains('modal-overlay')) {
+                closeProjectModal();
+            }
+        });
+    </script>
+
+    <!-- API Integration -->
+    <script src="../js/dashboard-integration.js?v=2"></script>
+    <script>
+        // Force reload recommended projects if container is still showing loading state after 2 seconds
+        setTimeout(() => {
+            const container = document.getElementById('recommendedProjectsContainer');
+            if (container && container.innerHTML.includes('Loading recommended projects')) {
+                console.log('Forcing dashboard reload...');
+                if (window.DashboardAPI && window.DashboardAPI.initializeDashboardAPI) {
+                    window.DashboardAPI.initializeDashboardAPI();
+                }
+            }
+        }, 2000);
+    </script>
+</body>
+
+</html>

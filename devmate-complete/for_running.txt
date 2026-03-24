@@ -1,0 +1,10 @@
+Backend:
+cd "c:\SRM\SEM 6\SEPM\DevMate-Update-main\devmate-complete\backend"
+python -m flask db upgrade
+python app.py
+
+In two different Terminals 
+
+FrontEnd:
+cd "c:\SRM\SEM 6\SEPM\DevMate-Update-main\devmate-complete"
+python -m http.server 8000

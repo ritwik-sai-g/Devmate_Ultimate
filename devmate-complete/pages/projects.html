@@ -1,0 +1,1464 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - DevMate</title>
+    <meta name="description"
+        content="Explore all projects on DevMate. Find open projects, join teams, or showcase your own work.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css?v=2">
+</head>
+
+<body>
+    <!-- Dashboard Layout -->
+    <div class="dashboard-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="../index.html" class="sidebar-logo">DevMate</a>
+            </div>
+
+            <nav class="sidebar-nav">
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="dashboard.html" class="nav-item-link">
+                            <span class="nav-icon">🏠</span>
+                            <span class="nav-text">Home</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="discover.html" class="nav-item-link">
+                            <span class="nav-icon">🔍</span>
+                            <span class="nav-text">Discover</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="projects.html" class="nav-item-link">
+                            <span class="nav-icon">💡</span>
+                            <span class="nav-text">Projects</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="teams.html" class="nav-item-link">
+                            <span class="nav-icon">👥</span>
+                            <span class="nav-text">Teams</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="team-chat.html" class="nav-item-link">
+                            <span class="nav-icon">💬</span>
+                            <span class="nav-text">Team Chat</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="personal-chat.html" class="nav-item-link">
+                            <span class="nav-icon">📱</span>
+                            <span class="nav-text">Personal Chat</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="events.html" class="nav-item-link">
+                            <span class="nav-icon">📅</span>
+                            <span class="nav-text">Events</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="resources.html" class="nav-item-link">
+                            <span class="nav-icon">📚</span>
+                            <span class="nav-text">Resources</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="profile.html" class="nav-item-link">
+                            <span class="nav-icon">👤</span>
+                            <span class="nav-text">Profile</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- User Profile Card -->
+            <div class="sidebar-profile">
+                <div class="profile-avatar-small">U</div>
+                <div class="profile-info-small">
+                    <div class="profile-name-small">Loading...</div>
+                    <div class="profile-college-small"></div>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content" id="mainContent">
+            <!-- Header Bar -->
+            <header class="content-header">
+                <div class="search-container">
+                    <input type="text" class="search-input"
+                        placeholder="Search projects by title, skills, or description..." id="searchInput">
+                </div>
+                <div class="header-actions">
+                    <div class="notification-container">
+                        <button class="notification-bell" id="notificationBell">
+                            🔔
+                            <span class="notification-dot" id="notificationDot"></span>
+                        </button>
+                        <div class="notification-dropdown" id="notificationDropdown">
+                            <div class="notification-header">Notifications</div>
+                            <div class="notification-item">
+                                <span class="notification-text">New message from Priya Sharma</span>
+                                <span class="notification-time">2 min ago</span>
+                            </div>
+                            <div class="notification-item">
+                                <span class="notification-text">Your team "AI Study Assistant" has an update</span>
+                                <span class="notification-time">5 min ago</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="profile.html" class="profile-avatar">M</a>
+                </div>
+            </header>
+
+            <!-- Coming Soon Section -->
+            <div
+                style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 80vh; padding: 2rem;">
+                <h1
+                    style="font-family: var(--font-heading); font-size: 3.5rem; font-weight: 700; color: var(--primary-color); margin-bottom: 1rem; text-align: center;">
+                    Coming Soon 🚀</h1>
+                <p
+                    style="font-family: var(--font-body); font-size: 1.2rem; color: var(--text-muted); margin-bottom: 2rem; text-align: center; max-width: 600px;">
+                    We're working hard to bring you the Projects feature. Stay tuned for updates!</p>
+                <a href="dashboard.html"
+                    style="padding: 0.75rem 2rem; background-color: var(--primary-color); color: white; border-radius: 8px; text-decoration: none; font-weight: 500; font-family: var(--font-body); transition: all 0.3s ease;">←
+                    Back to Dashboard</a>
+            </div>
+            <div class="projects-header">
+                <div>
+                    <h1 class="page-title">All Projects</h1>
+                    <p class="page-subtitle">Discover exciting projects and find your perfect team</p>
+                </div>
+                <button class="btn btn-primary" id="createProjectBtn"
+                    onclick="if(window.openCreateProjectModal){window.openCreateProjectModal();}else{alert('Page is still loading. Please wait a moment and try again.');}">+
+                    Create Project</button>
+            </div>
+
+            <!-- Filter Section -->
+            <div class="filter-section">
+                <div class="filter-group">
+                    <label class="filter-label">Status</label>
+                    <select class="filter-select" id="statusFilter">
+                        <option value="">All Projects</option>
+                        <option value="Open">Open for Members</option>
+                        <option value="In Progress">In Progress</option>
+                        <option value="Completed">Completed</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label class="filter-label">Technology</label>
+                    <select class="filter-select" id="techFilter">
+                        <option value="">All Technologies</option>
+                        <option value="Machine Learning">Machine Learning</option>
+                        <option value="Web Development">Web Development</option>
+                        <option value="Mobile Development">Mobile Development</option>
+                        <option value="Blockchain">Blockchain</option>
+                        <option value="UI/UX Design">UI/UX Design</option>
+                        <option value="Data Science">Data Science</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label class="filter-label">Team Size</label>
+                    <select class="filter-select" id="teamSizeFilter">
+                        <option value="">Any Size</option>
+                        <option value="Small">Small (2-3 members)</option>
+                        <option value="Medium">Medium (4-6 members)</option>
+                        <option value="Large">Large (7+ members)</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Project Card 1 -->
+                <div class="project-card-grid" data-status="Open" data-tech="Machine Learning,Python,TensorFlow"
+                    data-size="Small">
+                    <h3 class="project-card-title">AI-Powered Study Assistant</h3>
+                    <p class="project-card-description">Develop an intelligent system to analyze student learning
+                        patterns and suggest personalized study paths using machine learning algorithms. The system will
+                        integrate with existing educational resources and provide real-time feedback.</p>
+                    <div class="project-card-skills">
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">TensorFlow</span>
+                        <span class="skill-tag">Flask</span>
+                    </div>
+                    <div class="project-card-footer">
+                        <div class="project-card-meta">
+                            <span class="members-needed">👥 Need 2 more members</span>
+                            <span class="project-status open">Open</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="openProjectModal('ai-study-assistant')">View
+                            Project</button>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="project-card-grid" data-status="Open" data-tech="Web Development,React,Node.js"
+                    data-size="Medium">
+                    <h3 class="project-card-title">Sustainable Campus App</h3>
+                    <p class="project-card-description">Create a comprehensive mobile application to promote
+                        eco-friendly practices and resource management on campus. Features include carbon footprint
+                        tracking, waste management optimization, and green event organization.</p>
+                    <div class="project-card-skills">
+                        <span class="skill-tag">React Native</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">UI/UX Design</span>
+                        <span class="skill-tag">Firebase</span>
+                    </div>
+                    <div class="project-card-footer">
+                        <div class="project-card-meta">
+                            <span class="members-needed">👥 Need 3 more members</span>
+                            <span class="project-status open">Open</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="openProjectModal('sustainable-campus')">View
+                            Project</button>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="project-card-grid" data-status="In Progress" data-tech="Blockchain,Solidity,Web3"
+                    data-size="Small">
+                    <h3 class="project-card-title">Blockchain Voting System</h3>
+                    <p class="project-card-description">Build a secure and transparent voting system using blockchain
+                        technology to ensure integrity and prevent fraud. The system features smart contract-based vote
+                        recording and real-time result verification.</p>
+                    <div class="project-card-skills">
+                        <span class="skill-tag">Blockchain</span>
+                        <span class="skill-tag">Solidity</span>
+                        <span class="skill-tag">Web3.js</span>
+                        <span class="skill-tag">React</span>
+                    </div>
+                    <div class="project-card-footer">
+                        <div class="project-card-meta">
+                            <span class="members-needed">👥 Team Complete</span>
+                            <span class="project-status in-progress">In Progress</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="openProjectModal('blockchain-voting')">View
+                            Project</button>
+                    </div>
+                </div>
+
+                <!-- Project Card 4 -->
+                <div class="project-card-grid" data-status="Open" data-tech="IoT,Arduino,Mobile Development"
+                    data-size="Small">
+                    <h3 class="project-card-title">Smart Home Automation</h3>
+                    <p class="project-card-description">Build an intelligent home automation system that integrates IoT
+                        sensors, machine learning algorithms, and user-friendly interfaces to create a seamless smart
+                        living experience with energy optimization.</p>
+                    <div class="project-card-skills">
+                        <span class="skill-tag">IoT</span>
+                        <span class="skill-tag">Arduino</span>
+                        <span class="skill-tag">Mobile Development</span>
+                        <span class="skill-tag">Machine Learning</span>
+                    </div>
+                    <div class="project-card-footer">
+                        <div class="project-card-meta">
+                            <span class="members-needed">👥 Need 1 more member</span>
+                            <span class="project-status open">Open</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="openProjectModal('smart-home')">View Project</button>
+                    </div>
+                </div>
+
+                <!-- Project Card 5 -->
+                <div class="project-card-grid" data-status="Open" data-tech="Web Development,Data Visualization"
+                    data-size="Small">
+                    <h3 class="project-card-title">Personal Finance Tracker</h3>
+                    <p class="project-card-description">Develop a comprehensive web application to help students track
+                        their expenses, manage budgets, and gain insights into their spending patterns through
+                        interactive data visualizations and smart recommendations.</p>
+                    <div class="project-card-skills">
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">D3.js</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">MongoDB</span>
+                    </div>
+                    <div class="project-card-footer">
+                        <div class="project-card-meta">
+                            <span class="members-needed">👥 Need 2 more members</span>
+                            <span class="project-status open">Open</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="openProjectModal('personal-finance')">View
+                            Project</button>
+                    </div>
+                </div>
+
+                <!-- Project Card 6 -->
+                <div class="project-card-grid" data-status="Completed" data-tech="Computer Vision,AI" data-size="Small">
+                    <h3 class="project-card-title">Gesture Control Interface</h3>
+                    <p class="project-card-description">Create an innovative interface that allows users to control
+                        devices using hand gestures captured by a camera. Successfully implemented real-time gesture
+                        recognition with high accuracy and low latency.</p>
+                    <div class="project-card-skills">
+                        <span class="skill-tag">Computer Vision</span>
+                        <span class="skill-tag">OpenCV</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">TensorFlow</span>
+                    </div>
+                    <div class="project-card-footer">
+                        <div class="project-card-meta">
+                            <span class="members-needed">👥 3 members</span>
+                            <span class="project-status completed">Completed</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="openProjectModal('gesture-control')">View
+                            Project</button>
+                    </div>
+                </div>
+
+                <!-- Project Card 7 -->
+                <div class="project-card-grid" data-status="Open" data-tech="Game Development,Unity" data-size="Medium">
+                    <h3 class="project-card-title">Educational VR Game</h3>
+                    <p class="project-card-description">Develop an immersive virtual reality educational game that makes
+                        learning interactive and engaging. The game will cover various subjects through gamified
+                        experiences and adaptive learning mechanisms.</p>
+                    <div class="project-card-skills">
+                        <span class="skill-tag">Unity</span>
+                        <span class="skill-tag">C#</span>
+                        <span class="skill-tag">VR Development</span>
+                        <span class="skill-tag">3D Modeling</span>
+                    </div>
+                    <div class="project-card-footer">
+                        <div class="project-card-meta">
+                            <span class="members-needed">👥 Need 4 more members</span>
+                            <span class="project-status open">Open</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="openProjectModal('vr-game')">View Project</button>
+                    </div>
+                </div>
+
+                <!-- Project Card 8 -->
+                <div class="project-card-grid" data-status="In Progress" data-tech="Data Science,Machine Learning"
+                    data-size="Small">
+                    <h3 class="project-card-title">Climate Data Analysis Platform</h3>
+                    <p class="project-card-description">Build a comprehensive platform for analyzing climate data using
+                        advanced machine learning techniques. The platform will provide insights into climate patterns
+                        and help predict environmental changes.</p>
+                    <div class="project-card-skills">
+                        <span class="skill-tag">Data Science</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">Visualization</span>
+                    </div>
+                    <div class="project-card-footer">
+                        <div class="project-card-meta">
+                            <span class="members-needed">👥 Team Complete</span>
+                            <span class="project-status in-progress">In Progress</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="openProjectModal('climate-analysis')">View
+                            Project</button>
+                    </div>
+                </div>
+            </div>
+    </div>
+    </main>
+    </div>
+
+    <!-- Project Modal -->
+    <div class="modal-overlay" id="projectModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProjectModal()">×</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Project details will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Create Project Modal -->
+    <div class="modal-overlay" id="createProjectModal">
+        <div class="modal-content" style="max-width: 600px;">
+            <button class="modal-close" onclick="closeCreateProjectModal()">×</button>
+            <div class="modal-body">
+                <h2 class="modal-title">Create New Project</h2>
+                <form id="createProjectForm" onsubmit="handleCreateProject(event)">
+                    <div class="form-group">
+                        <label for="projectTitle" class="form-label">Project Title *</label>
+                        <input type="text" id="projectTitle" class="form-input" placeholder="Enter project title"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label for="projectDescription" class="form-label">Description *</label>
+                        <textarea id="projectDescription" class="form-textarea" rows="5"
+                            placeholder="Describe your project, goals, and what you're looking for..."
+                            required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="projectSkills" class="form-label">Required Skills</label>
+                        <input type="text" id="projectSkills" class="form-input"
+                            placeholder="Enter skills separated by commas (e.g., React, Node.js, Python)">
+                        <small style="color: var(--text-muted); font-size: 0.875rem;">Separate multiple skills with
+                            commas</small>
+                    </div>
+                    <div class="form-group">
+                        <label for="membersNeeded" class="form-label">Members Needed</label>
+                        <input type="number" id="membersNeeded" class="form-input" min="1" max="10" value="3" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="projectStatus" class="form-label">Status</label>
+                        <select id="projectStatus" class="form-input">
+                            <option value="open">Open for Members</option>
+                            <option value="in-progress">In Progress</option>
+                        </select>
+                    </div>
+                    <div class="modal-actions" style="margin-top: 1.5rem;">
+                        <button type="submit" class="btn btn-primary">Create Project</button>
+                        <button type="button" class="btn btn-secondary"
+                            onclick="closeCreateProjectModal()">Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        .projects-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 2rem;
+        }
+
+        .projects-header>div {
+            flex: 1;
+        }
+
+        @media (max-width: 768px) {
+            .projects-header {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .form-input,
+        .form-textarea,
+        .form-select {
+            width: 100%;
+            padding: 0.75rem;
+            background: var(--bg-secondary);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-md);
+            color: var(--text-primary);
+            font-size: 0.875rem;
+        }
+
+        .form-input:focus,
+        .form-textarea:focus,
+        .form-select:focus {
+            outline: none;
+            border-color: var(--accent-primary);
+        }
+
+        .form-textarea {
+            resize: vertical;
+            font-family: inherit;
+        }
+    </style>
+    <script src="../js/api.js?v=2"></script>
+    <script src="../js/app.js?v=2"></script>
+    <script>
+        // Sidebar is fixed open; collapse/expand removed across app
+
+        // Notification dropdown functionality with join requests
+        const notificationBell = document.getElementById('notificationBell');
+        const notificationDropdown = document.getElementById('notificationDropdown');
+        const notificationDot = document.getElementById('notificationDot');
+
+        // Check membership status for a project
+        async function checkMembershipStatus(projectId, teamMembers) {
+            if (!window.DevMateAPI || !window.DevMateAPI.auth) {
+                return 'unknown';
+            }
+
+            try {
+                const currentUser = await window.DevMateAPI.auth.getCurrentUser();
+                if (!currentUser) {
+                    return 'unknown';
+                }
+
+                // Check if user is already a team member
+                const isMember = teamMembers.some(member => {
+                    const userId = member.user_id || member.user?.id || member.id;
+                    return userId === currentUser.id;
+                });
+
+                if (isMember) {
+                    return 'member';
+                }
+
+                // Check if there's a pending join request
+                try {
+                    const myRequests = await window.DevMateAPI.projects.getMyJoinRequests();
+                    if (myRequests && myRequests.requests) {
+                        const pendingRequest = myRequests.requests.find(req =>
+                            req.project_id === projectId && req.status === 'pending'
+                        );
+                        if (pendingRequest) {
+                            return 'pending';
+                        }
+                    }
+                } catch (e) {
+                    console.log('Could not check pending requests:', e);
+                }
+
+                return 'available';
+            } catch (e) {
+                console.error('Error checking membership:', e);
+                return 'unknown';
+            }
+        }
+
+        // Update join button based on status
+        function updateJoinButton(button, status) {
+            if (!button) return;
+
+            switch (status) {
+                case 'member':
+                    button.disabled = true;
+                    button.textContent = 'Already a Member';
+                    button.classList.remove('btn-primary');
+                    button.classList.add('btn-secondary');
+                    break;
+                case 'pending':
+                    button.disabled = true;
+                    button.textContent = 'Request Pending';
+                    button.classList.remove('btn-primary');
+                    button.classList.add('btn-secondary');
+                    break;
+                case 'available':
+                    button.disabled = false;
+                    button.textContent = 'Request to Join Team';
+                    button.classList.remove('btn-secondary');
+                    button.classList.add('btn-primary');
+                    break;
+                default:
+                    // unknown - keep default state
+                    break;
+            }
+        }
+
+        // Load and display join requests
+        async function loadJoinRequestNotifications() {
+            if (!window.DevMateAPI || !window.DevMateAPI.auth || !window.DevMateAPI.projects) {
+                console.log('API not available for notifications');
+                return;
+            }
+
+            try {
+                const currentUser = await window.DevMateAPI.auth.getCurrentUser();
+                if (!currentUser) {
+                    console.log('User not authenticated, skipping notifications');
+                    if (notificationDot) notificationDot.style.display = 'none';
+                    return;
+                }
+
+                console.log('Loading join requests for creator:', currentUser.id);
+
+                // Use the dedicated endpoint to get all pending requests for my projects
+                if (window.DevMateAPI.projects.getPendingJoinRequestsForMe) {
+                    const response = await window.DevMateAPI.projects.getPendingJoinRequestsForMe();
+                    console.log('Join requests response:', response);
+
+                    if (response && response.requests) {
+                        console.log(`Found ${response.requests.length} pending join requests`);
+                        updateNotificationUI(response.requests);
+                    } else {
+                        console.log('No join requests found');
+                        updateNotificationUI([]);
+                    }
+                } else {
+                    // Fallback: Get all projects created by user and check each one
+                    console.log('Using fallback method to load join requests');
+                    const myProjects = await window.DevMateAPI.projects.getByUser(currentUser.id, {});
+
+                    if (!myProjects || !myProjects.projects || myProjects.projects.length === 0) {
+                        console.log('No projects found for user');
+                        updateNotificationUI([]);
+                        return;
+                    }
+
+                    console.log(`Found ${myProjects.projects.length} projects created by user`);
+
+                    // Get all pending join requests for user's projects
+                    let allRequests = [];
+                    for (const project of myProjects.projects) {
+                        try {
+                            const requests = await window.DevMateAPI.projects.getJoinRequests(project.id, 'pending');
+                            if (requests && requests.requests) {
+                                requests.requests.forEach(req => {
+                                    req.project_title = project.title;
+                                    req.project_id = project.id;
+                                });
+                                allRequests.push(...requests.requests);
+                            }
+                        } catch (e) {
+                            console.log('Could not load requests for project:', project.id, e);
+                        }
+                    }
+
+                    console.log(`Total join requests found: ${allRequests.length}`);
+                    // Update notification UI
+                    updateNotificationUI(allRequests);
+                }
+            } catch (e) {
+                console.error('Error loading join requests:', e);
+                if (notificationDot) notificationDot.style.display = 'none';
+            }
+        }
+
+        function updateNotificationUI(requests) {
+            if (!notificationDropdown) return;
+
+            const notificationHeader = notificationDropdown.querySelector('.notification-header');
+            if (!notificationHeader) return;
+
+            // Update notification dot
+            if (notificationDot) {
+                notificationDot.style.display = requests.length > 0 ? 'block' : 'none';
+            }
+
+            // Clear existing items (except header)
+            const existingItems = notificationDropdown.querySelectorAll('.notification-item');
+            existingItems.forEach(item => item.remove());
+
+            if (requests.length === 0) {
+                const emptyItem = document.createElement('div');
+                emptyItem.className = 'notification-item';
+                emptyItem.style.padding = '1rem';
+                emptyItem.style.textAlign = 'center';
+                emptyItem.style.color = 'var(--text-muted)';
+                emptyItem.textContent = 'No new notifications';
+                notificationDropdown.appendChild(emptyItem);
+                return;
+            }
+
+            // Add join request items
+            requests.forEach(request => {
+                const item = document.createElement('div');
+                item.className = 'notification-item join-request-item';
+                item.dataset.requestId = request.id;
+                item.dataset.userId = request.user_id;
+
+                const userName = request.user?.name || 'Unknown User';
+                const projectTitle = request.project_title || 'Project';
+                const timeAgo = formatTimeAgo(request.created_at);
+
+                item.innerHTML = `
+                    <div style="display: flex; flex-direction: column; gap: 0.25rem; flex: 1;">
+                        <span class="notification-text">
+                            <strong>${userName}</strong> wants to join <strong>${projectTitle}</strong>
+                        </span>
+                        <span class="notification-time">${timeAgo}</span>
+                    </div>
+                    <div style="display: flex; gap: 0.5rem; margin-top: 0.5rem;">
+                        <button class="btn btn-sm btn-secondary" onclick="viewRequesterProfile(${request.user_id}, event)" style="font-size: 0.75rem; padding: 0.25rem 0.5rem;">View Profile</button>
+                        <button class="btn btn-sm btn-success" onclick="acceptJoinRequest(${request.id}, event)" style="font-size: 0.75rem; padding: 0.25rem 0.5rem;">Accept</button>
+                        <button class="btn btn-sm btn-danger" onclick="rejectJoinRequest(${request.id}, event)" style="font-size: 0.75rem; padding: 0.25rem 0.5rem;">Reject</button>
+                    </div>
+                `;
+                notificationDropdown.appendChild(item);
+            });
+        }
+
+        function formatTimeAgo(timestamp) {
+            if (!timestamp) return 'Just now';
+            const date = new Date(timestamp);
+            const now = new Date();
+            const diff = now - date;
+            const minutes = Math.floor(diff / 60000);
+            const hours = Math.floor(minutes / 60);
+            const days = Math.floor(hours / 24);
+
+            if (minutes < 1) return 'Just now';
+            if (minutes < 60) return `${minutes}m ago`;
+            if (hours < 24) return `${hours}h ago`;
+            if (days < 7) return `${days}d ago`;
+            return date.toLocaleDateString();
+        }
+
+        // Make functions globally accessible
+        window.viewRequesterProfile = async function (userId, event) {
+            if (event) event.stopPropagation();
+            // Navigate to profile page
+            window.location.href = `profile.html?id=${userId}`;
+        };
+
+        window.acceptJoinRequest = async function (requestId, event) {
+            if (event) event.stopPropagation();
+
+            if (!window.DevMateAPI || !window.DevMateAPI.projects) {
+                alert('API not available');
+                return;
+            }
+
+            try {
+                const response = await window.DevMateAPI.projects.acceptJoinRequest(requestId);
+                if (response && response.message) {
+                    showNotification(response.message, 'success');
+                    // Reload notifications
+                    await loadJoinRequestNotifications();
+                    // Reload projects if on projects page
+                    if (window.loadProjectsFromAPI) {
+                        setTimeout(() => window.loadProjectsFromAPI(), 1000);
+                    }
+                }
+            } catch (error) {
+                console.error('Error accepting request:', error);
+                showNotification('Failed to accept request: ' + (error.message || 'Unknown error'), 'error');
+            }
+        };
+
+        window.rejectJoinRequest = async function (requestId, event) {
+            if (event) event.stopPropagation();
+
+            if (!window.DevMateAPI || !window.DevMateAPI.projects) {
+                alert('API not available');
+                return;
+            }
+
+            if (!confirm('Are you sure you want to reject this join request?')) {
+                return;
+            }
+
+            try {
+                const response = await window.DevMateAPI.projects.rejectJoinRequest(requestId);
+                if (response && response.message) {
+                    showNotification(response.message, 'info');
+                    // Reload notifications
+                    await loadJoinRequestNotifications();
+                }
+            } catch (error) {
+                console.error('Error rejecting request:', error);
+                showNotification('Failed to reject request: ' + (error.message || 'Unknown error'), 'error');
+            }
+        };
+
+        notificationBell.addEventListener('click', (e) => {
+            e.stopPropagation();
+            notificationDropdown.classList.toggle('show');
+            // Load requests when dropdown opens
+            if (notificationDropdown.classList.contains('show')) {
+                loadJoinRequestNotifications();
+            }
+        });
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!notificationBell.contains(e.target) && !notificationDropdown.contains(e.target)) {
+                notificationDropdown.classList.remove('show');
+            }
+        });
+
+        // Load notifications on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(loadJoinRequestNotifications, 1000);
+            // Refresh notifications every 30 seconds
+            setInterval(loadJoinRequestNotifications, 30000);
+        });
+
+        // Filter functionality
+        const searchInput = document.getElementById('searchInput');
+        const statusFilter = document.getElementById('statusFilter');
+        const techFilter = document.getElementById('techFilter');
+        const teamSizeFilter = document.getElementById('teamSizeFilter');
+        const projectsGrid = document.getElementById('projectsGrid');
+
+        function filterProjects() {
+            const searchTerm = searchInput.value.toLowerCase();
+            const selectedStatus = statusFilter.value;
+            const selectedTech = techFilter.value;
+            const selectedSize = teamSizeFilter.value;
+
+            const projectCards = projectsGrid.querySelectorAll('.project-card-grid');
+
+            projectCards.forEach(card => {
+                const title = card.querySelector('.project-card-title').textContent.toLowerCase();
+                const description = card.querySelector('.project-card-description').textContent.toLowerCase();
+                const status = card.dataset.status;
+                const tech = card.dataset.tech.toLowerCase();
+                const size = card.dataset.size;
+
+                const matchesSearch = title.includes(searchTerm) || description.includes(searchTerm) || tech.includes(searchTerm);
+                const matchesStatus = !selectedStatus || status === selectedStatus;
+                const matchesTech = !selectedTech || tech.includes(selectedTech.toLowerCase());
+                const matchesSize = !selectedSize || size === selectedSize;
+
+                if (matchesSearch && matchesStatus && matchesTech && matchesSize) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        searchInput.addEventListener('input', filterProjects);
+        statusFilter.addEventListener('change', filterProjects);
+        techFilter.addEventListener('change', filterProjects);
+        teamSizeFilter.addEventListener('change', filterProjects);
+
+        // Project modal functionality (reusing the same data from dashboard)
+        const projectData = {
+            'ai-study-assistant': {
+                title: 'AI-Powered Study Assistant',
+                description: 'This innovative project aims to revolutionize the way students approach learning by leveraging artificial intelligence and machine learning technologies. The system will analyze individual learning patterns, identify knowledge gaps, and provide personalized study recommendations.\n\nKey features include adaptive learning algorithms, progress tracking, intelligent content curation, and collaborative study group formation. The platform will integrate with existing educational resources and provide real-time feedback to help students optimize their learning strategies.\n\nThe project combines cutting-edge AI research with practical educational applications, making it an excellent opportunity for students interested in both technology and education.',
+                skills: ['Machine Learning', 'Python', 'TensorFlow', 'Flask', 'React'],
+                members: [
+                    { name: 'Priya Sharma', avatar: 'P', role: 'ML Engineer' },
+                    { name: 'Arjun Patel', avatar: 'A', role: 'Backend Developer' }
+                ]
+            },
+            'sustainable-campus': {
+                title: 'Sustainable Campus App',
+                description: 'A comprehensive mobile application designed to promote environmental consciousness and sustainable practices within college campuses. The app will serve as a central hub for eco-friendly initiatives, resource management, and community engagement.\n\nFeatures include carbon footprint tracking, waste management optimization, energy consumption monitoring, sustainable transportation coordination, and green event organization. Students can participate in challenges, earn eco-points, and contribute to campus-wide sustainability goals.\n\nThis project addresses the growing need for environmental awareness in educational institutions and provides practical tools for creating positive environmental impact.',
+                skills: ['React Native', 'Node.js', 'UI/UX Design', 'Firebase', 'MongoDB'],
+                members: [
+                    { name: 'Kavya Nair', avatar: 'K', role: 'Mobile Developer' },
+                    { name: 'Ananya Reddy', avatar: 'An', role: 'UI/UX Designer' }
+                ]
+            },
+            'blockchain-voting': {
+                title: 'Blockchain Voting System',
+                description: 'A revolutionary voting system built on blockchain technology to ensure transparency, security, and immutability in electoral processes. This project addresses critical issues in traditional voting systems by leveraging decentralized ledger technology.\n\nThe system features smart contract-based vote recording, cryptographic security measures, real-time result verification, and complete audit trails. Voters can cast their ballots securely while maintaining anonymity, and results can be verified by any participant in the network.\n\nThis project is particularly relevant for student government elections, organizational decision-making, and as a proof-of-concept for larger democratic processes.',
+                skills: ['Blockchain', 'Solidity', 'Web3.js', 'React', 'Ethereum'],
+                members: [
+                    { name: 'Rohit Kumar', avatar: 'R', role: 'Blockchain Developer' },
+                    { name: 'Vikram Singh', avatar: 'V', role: 'Smart Contract Developer' }
+                ]
+            },
+            'smart-home': {
+                title: 'Smart Home Automation',
+                description: 'An intelligent home automation system that integrates IoT sensors, machine learning algorithms, and user-friendly interfaces to create a seamless smart living experience. The system learns from user behavior patterns and automatically adjusts home settings for optimal comfort and energy efficiency.\n\nKey components include automated lighting and climate control, security monitoring, energy usage optimization, voice command integration, and mobile app control. The system can predict user needs and make proactive adjustments to home settings.\n\nThis project combines hardware and software development, making it ideal for students interested in IoT, embedded systems, and practical technology applications.',
+                skills: ['IoT', 'Arduino', 'Mobile Development', 'Machine Learning', 'Python'],
+                members: [
+                    { name: 'Vikram Singh', avatar: 'V', role: 'IoT Developer' },
+                    { name: 'Priya Sharma', avatar: 'P', role: 'ML Engineer' }
+                ]
+            },
+            'personal-finance': {
+                title: 'Personal Finance Tracker',
+                description: 'A comprehensive web application designed to help students track their expenses, manage budgets, and gain insights into their spending patterns. The platform features interactive data visualizations, smart categorization, and personalized financial recommendations.\n\nKey features include expense tracking, budget planning, financial goal setting, spending analysis, and educational resources about personal finance. The application uses machine learning to provide intelligent insights and suggestions for better financial management.\n\nThis project is perfect for students interested in fintech, data visualization, and creating practical solutions for everyday problems.',
+                skills: ['React', 'D3.js', 'Node.js', 'MongoDB', 'Machine Learning'],
+                members: [
+                    { name: 'Sneha Patel', avatar: 'S', role: 'Full Stack Developer' }
+                ]
+            },
+            'gesture-control': {
+                title: 'Gesture Control Interface',
+                description: 'An innovative interface that allows users to control devices using hand gestures captured by a camera. The system uses advanced computer vision and machine learning techniques to recognize and interpret hand movements in real-time.\n\nThe project successfully implemented gesture recognition with high accuracy and low latency, making it suitable for various applications including gaming, presentations, and accessibility tools. The system can recognize multiple gesture types and adapt to different users.\n\nThis completed project demonstrates the practical application of computer vision technology and serves as an excellent example of human-computer interaction innovation.',
+                skills: ['Computer Vision', 'OpenCV', 'Python', 'TensorFlow', 'Real-time Processing'],
+                members: [
+                    { name: 'Arjun Patel', avatar: 'A', role: 'Computer Vision Engineer' },
+                    { name: 'Neha Gupta', avatar: 'N', role: 'ML Engineer' },
+                    { name: 'Kavya Nair', avatar: 'K', role: 'Software Developer' }
+                ]
+            },
+            'vr-game': {
+                title: 'Educational VR Game',
+                description: 'An immersive virtual reality educational game that makes learning interactive and engaging through gamified experiences. The game covers various subjects including science, mathematics, and history through virtual environments and interactive simulations.\n\nFeatures include adaptive learning mechanisms, progress tracking, multiplayer collaboration, and comprehensive curriculum integration. The VR experience provides hands-on learning opportunities that are impossible in traditional classroom settings.\n\nThis ambitious project requires expertise in game development, VR technologies, educational design, and 3D modeling, making it an excellent opportunity for interdisciplinary collaboration.',
+                skills: ['Unity', 'C#', 'VR Development', '3D Modeling', 'Educational Design'],
+                members: [
+                    { name: 'Neha Gupta', avatar: 'N', role: 'Game Developer' }
+                ]
+            },
+            'climate-analysis': {
+                title: 'Climate Data Analysis Platform',
+                description: 'A comprehensive platform for analyzing climate data using advanced machine learning techniques and statistical models. The platform processes large datasets from various sources to provide insights into climate patterns and environmental changes.\n\nThe system features predictive modeling, trend analysis, interactive visualizations, and automated reporting capabilities. It helps researchers and policymakers understand climate trends and make data-driven decisions for environmental protection.\n\nThis project combines data science, environmental science, and web development to create a powerful tool for climate research and awareness.',
+                skills: ['Data Science', 'Python', 'Machine Learning', 'Visualization', 'Statistical Analysis'],
+                members: [
+                    { name: 'Sneha Patel', avatar: 'S', role: 'Data Scientist' },
+                    { name: 'Priya Sharma', avatar: 'P', role: 'ML Engineer' }
+                ]
+            }
+        };
+
+        // Notification/toast system - make globally accessible
+        window.showNotification = function (message, type = 'success') {
+            // Remove existing notifications
+            const existingNotif = document.querySelector('.notification-toast');
+            if (existingNotif) {
+                existingNotif.remove();
+            }
+
+            // Create notification element
+            const notification = document.createElement('div');
+            notification.className = `notification-toast notification-${type}`;
+            notification.innerHTML = `
+                <div class="notification-content">
+                    <span class="notification-icon">${type === 'success' ? '✅' : type === 'error' ? '❌' : 'ℹ️'}</span>
+                    <span class="notification-message">${message}</span>
+                </div>
+            `;
+
+            // Add to body
+            document.body.appendChild(notification);
+
+            // Show with animation
+            setTimeout(() => {
+                notification.classList.add('show');
+            }, 10);
+
+            // Auto-hide after 3 seconds
+            setTimeout(() => {
+                notification.classList.remove('show');
+                setTimeout(() => {
+                    if (notification.parentNode) {
+                        notification.remove();
+                    }
+                }, 300);
+            }, 3000);
+        };
+
+        // Handle join team request - make globally accessible
+        window.handleJoinTeamRequest = async function (projectId, isDynamicProject = false) {
+            try {
+                const joinButton = document.querySelector('.modal-actions .join-button, .modal-actions .btn-primary');
+                if (!joinButton) return;
+
+                // Don't allow joining if already a member or request pending
+                if (joinButton.disabled || joinButton.textContent.includes('Member') || joinButton.textContent.includes('Pending')) {
+                    return;
+                }
+
+                // Disable button during request
+                const originalText = joinButton.textContent;
+                joinButton.disabled = true;
+                joinButton.textContent = 'Sending...';
+
+                if (isDynamicProject && window.DevMateAPI && window.DevMateAPI.projects) {
+                    // For dynamic projects loaded from API
+                    const projectIdNum = typeof projectId === 'string' ? parseInt(projectId) : projectId;
+                    await window.DevMateAPI.projects.join(projectIdNum);
+                } else {
+                    // For static demo projects, simulate API call
+                    await new Promise(resolve => setTimeout(resolve, 500));
+                }
+
+                // Show success notification
+                showNotification('Request sent successfully! The team lead will review your request.', 'success');
+
+                // Update button state
+                joinButton.disabled = false;
+                joinButton.textContent = 'Request Sent ✓';
+                joinButton.classList.add('btn-success');
+
+                // Close modal after a short delay
+                setTimeout(() => {
+                    closeProjectModal();
+                }, 1500);
+
+            } catch (error) {
+                console.error('Error joining project:', error);
+
+                // Check for specific error messages and show user-friendly notifications
+                const errorMessage = error.message || 'Unknown error';
+                let userMessage = 'Failed to send request. Please try again.';
+
+                // Find button with flexible selector
+                const joinButton = document.querySelector('.modal-actions .join-button, .modal-actions .btn-primary');
+
+                if (errorMessage.includes('already a team member')) {
+                    userMessage = 'You are already a member of this team!';
+                    // Update button to show already member status
+                    if (joinButton) {
+                        joinButton.disabled = true;
+                        joinButton.textContent = 'Already a Member';
+                        joinButton.classList.add('btn-secondary');
+                        joinButton.classList.remove('btn-primary');
+                    }
+                } else if (errorMessage.includes('already a pending request') || errorMessage.includes('pending request')) {
+                    userMessage = 'You already have a pending request for this project.';
+                    // Update button to show pending status
+                    if (joinButton) {
+                        joinButton.disabled = true;
+                        joinButton.textContent = 'Request Pending';
+                        joinButton.classList.add('btn-secondary');
+                        joinButton.classList.remove('btn-primary');
+                    }
+                } else if (errorMessage.includes('not accepting new members')) {
+                    userMessage = 'This project is not currently accepting new members.';
+                }
+
+                showNotification(userMessage, 'error');
+
+                // Re-enable button only if not already disabled and not showing member/pending status
+                if (joinButton && !joinButton.disabled && !joinButton.textContent.includes('Member') && !joinButton.textContent.includes('Pending')) {
+                    joinButton.disabled = false;
+                    joinButton.textContent = 'Request to Join Team';
+                }
+            }
+        };
+
+        // Make openProjectModal globally accessible
+        window.openProjectModal = async function (projectId, isApiProject = false) {
+            const modalBody = document.getElementById('modalBody');
+            let project = null;
+            let isDynamicProject = false;
+
+            if (isApiProject) {
+                // Load from API projects
+                project = window.apiProjects[projectId];
+                if (!project) {
+                    console.error('API project not found:', projectId);
+                    return;
+                }
+                isDynamicProject = true;
+
+                // Format the project data for display (matching demo format exactly)
+                const techStack = project.tech_stack || [];
+                const requiredSkills = project.required_skills || [];
+                const allSkills = [...techStack, ...requiredSkills.map(s => typeof s === 'string' ? s : (s.name || s.skill?.name || s))].filter(Boolean);
+
+                // Get team members if available
+                let teamMembersHTML = '';
+                const teamMembers = project.team_members || [];
+
+                if (teamMembers && teamMembers.length > 0) {
+                    teamMembersHTML = teamMembers.map(member => {
+                        const user = member.user || member;
+                        const name = user?.name || 'Unknown';
+                        const avatar = user?.avatar || (name ? name[0].toUpperCase() : '?');
+                        const role = member.role || 'Team Member';
+                        return `
+                            <div class="team-member">
+                                <div class="member-avatar">${avatar}</div>
+                                <div class="member-info">
+                                    <div class="member-name">${name}</div>
+                                    <div class="member-role">${role}</div>
+                                </div>
+                            </div>
+                        `;
+                    }).join('');
+                } else {
+                    // If no team members, show project info similar to demo but styled consistently
+                    const currentMembers = project.current_members || 0;
+                    const membersNeeded = project.members_needed || 0;
+                    teamMembersHTML = `
+                        <div style="padding: 1rem; background: var(--bg-secondary); border-radius: var(--radius-md);">
+                            <p style="margin-bottom: 0.5rem;"><strong>Status:</strong> <span class="project-status ${(project.status || 'open').toLowerCase().replace(' ', '-')}">${project.status || 'Open'}</span></p>
+                            ${membersNeeded > 0 ? `<p style="margin-bottom: 0.5rem;"><strong>Members Needed:</strong> ${membersNeeded} (${currentMembers} current)</p>` : ''}
+                            ${project.creator ? `<p style="margin-bottom: 0.5rem;"><strong>Created by:</strong> ${project.creator.name || project.creator}</p>` : ''}
+                            ${project.created_at ? `<p style="margin-bottom: 0; color: var(--text-muted); font-size: 0.875rem;"><strong>Created:</strong> ${new Date(project.created_at).toLocaleDateString()}</p>` : ''}
+                        </div>
+                    `;
+                }
+
+                // Format description with paragraphs (like demo projects)
+                const descriptionHTML = project.description
+                    ? project.description.split('\n\n').map(paragraph => `<p>${paragraph}</p>`).join('')
+                    : '<p>No description available.</p>';
+
+                // Normalize status for display
+                let displayStatus = project.status || 'Open';
+                if (displayStatus.toLowerCase() === 'in-progress' || displayStatus.toLowerCase() === 'in progress') {
+                    displayStatus = 'In Progress';
+                } else if (displayStatus.toLowerCase() === 'completed' || displayStatus.toLowerCase() === 'complete') {
+                    displayStatus = 'Completed';
+                } else {
+                    displayStatus = 'Open';
+                }
+
+                // Check if current user is already a member or has pending request
+                let joinButtonHTML = '';
+                if (window.DevMateAPI && window.DevMateAPI.auth) {
+                    // Show button with default state, will be updated async after render
+                    joinButtonHTML = `<button class="btn btn-primary join-button" onclick="handleJoinTeamRequest(${project.id}, ${isDynamicProject})">Request to Join Team</button>`;
+                } else {
+                    joinButtonHTML = `<button class="btn btn-primary" onclick="handleJoinTeamRequest(${project.id}, ${isDynamicProject})">Request to Join Team</button>`;
+                }
+
+                modalBody.innerHTML = `
+                    <h2 class="modal-title">${project.title || 'Untitled Project'}</h2>
+                    <div class="modal-description">
+                        ${descriptionHTML}
+                    </div>
+                    <div class="modal-skills">
+                        <h3>Required Skills</h3>
+                        <div class="skills-list">
+                            ${allSkills.length > 0 ? allSkills.map(skill => `<span class="skill-tag">${typeof skill === 'string' ? skill : (skill.name || skill)}</span>`).join('') : '<p style="color: var(--text-muted);">No specific skills listed. Open to all skill levels.</p>'}
+                        </div>
+                    </div>
+                    <div class="modal-team">
+                        <h3>${teamMembers && teamMembers.length > 0 ? 'Current Team Members' : 'Project Info'}</h3>
+                        <div class="team-members">
+                            ${teamMembersHTML}
+                        </div>
+                    </div>
+                    <div class="modal-actions">
+                        ${joinButtonHTML}
+                        <button class="btn btn-secondary" onclick="closeProjectModal()">Close</button>
+                    </div>
+                `;
+
+                // Check membership status and update button after modal is rendered
+                if (window.DevMateAPI && window.DevMateAPI.auth) {
+                    checkMembershipStatus(project.id, teamMembers || []).then(status => {
+                        const buttonElement = document.querySelector('.modal-actions .join-button');
+                        if (buttonElement) {
+                            updateJoinButton(buttonElement, status);
+                        }
+                    });
+                }
+            } else {
+                // Load from demo project data
+                project = projectData[projectId];
+                if (!project) {
+                    console.error('Demo project not found:', projectId);
+                    return;
+                }
+                isDynamicProject = false;
+
+                modalBody.innerHTML = `
+                    <h2 class="modal-title">${project.title}</h2>
+                    <div class="modal-description">
+                        ${project.description.split('\n\n').map(paragraph => `<p>${paragraph}</p>`).join('')}
+                    </div>
+                    <div class="modal-skills">
+                        <h3>Required Skills</h3>
+                        <div class="skills-list">
+                            ${project.skills.map(skill => `<span class="skill-tag">${skill}</span>`).join('')}
+                        </div>
+                    </div>
+                    <div class="modal-team">
+                        <h3>Current Team Members</h3>
+                        <div class="team-members">
+                            ${project.members.map(member => `
+                                <div class="team-member">
+                                    <div class="member-avatar">${member.avatar}</div>
+                                    <div class="member-info">
+                                        <div class="member-name">${member.name}</div>
+                                        <div class="member-role">${member.role}</div>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                    <div class="modal-actions">
+                        <button class="btn btn-primary" onclick="handleJoinTeamRequest('${projectId}', ${isDynamicProject})">Request to Join Team</button>
+                        <button class="btn btn-secondary" onclick="closeProjectModal()">Close</button>
+                    </div>
+                `;
+            }
+
+            document.getElementById('projectModal').classList.add('show');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeProjectModal() {
+            document.getElementById('projectModal').classList.remove('show');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('projectModal').addEventListener('click', (e) => {
+            if (e.target.classList.contains('modal-overlay')) {
+                closeProjectModal();
+            }
+        });
+
+        // Create Project Modal Functions - make globally accessible
+        window.openCreateProjectModal = function () {
+            try {
+                const modal = document.getElementById('createProjectModal');
+                if (!modal) {
+                    console.error('Create project modal not found');
+                    alert('Modal not found. Please refresh the page.');
+                    return;
+                }
+                modal.classList.add('show');
+                document.body.style.overflow = 'hidden';
+            } catch (error) {
+                console.error('Error opening create project modal:', error);
+                alert('Error opening form. Please try again.');
+            }
+        };
+
+        window.closeCreateProjectModal = function () {
+            try {
+                const modal = document.getElementById('createProjectModal');
+                if (modal) {
+                    modal.classList.remove('show');
+                    document.body.style.overflow = 'auto';
+                    // Reset form
+                    const form = document.getElementById('createProjectForm');
+                    if (form) form.reset();
+                }
+            } catch (error) {
+                console.error('Error closing create project modal:', error);
+            }
+        };
+
+        window.handleCreateProject = async function (event) {
+            event.preventDefault();
+
+            if (!window.DevMateAPI || !window.DevMateAPI.projects) {
+                alert('API not loaded. Please refresh the page and try again.');
+                console.error('DevMateAPI not available');
+                return;
+            }
+
+            const titleEl = document.getElementById('projectTitle');
+            const descriptionEl = document.getElementById('projectDescription');
+            const skillsEl = document.getElementById('projectSkills');
+            const membersEl = document.getElementById('membersNeeded');
+            const statusEl = document.getElementById('projectStatus');
+
+            if (!titleEl || !descriptionEl) {
+                alert('Form fields not found. Please refresh the page.');
+                return;
+            }
+
+            const title = titleEl.value.trim();
+            const description = descriptionEl.value.trim();
+            const skillsInput = skillsEl ? skillsEl.value.trim() : '';
+            const membersNeeded = membersEl ? parseInt(membersEl.value) : 3;
+            const status = statusEl ? statusEl.value : 'open';
+
+            if (!title || !description) {
+                alert('Please fill in all required fields (Title and Description).');
+                return;
+            }
+
+            try {
+                // Show loading state
+                const submitBtn = event.target.querySelector('button[type="submit"]');
+                const originalText = submitBtn ? submitBtn.textContent : '';
+                if (submitBtn) {
+                    submitBtn.disabled = true;
+                    submitBtn.textContent = 'Creating...';
+                }
+
+                // Parse skills from comma-separated string
+                const requiredSkills = skillsInput ? skillsInput.split(',').map(s => s.trim()).filter(s => s) : [];
+
+                const projectData = {
+                    title,
+                    description,
+                    status,
+                    members_needed: membersNeeded,
+                    required_skills: requiredSkills.map(skill => ({ name: skill }))
+                };
+
+                const response = await DevMateAPI.projects.create(projectData);
+
+                if (response && response.id) {
+                    showNotification('Project created successfully!', 'success');
+                    if (window.closeCreateProjectModal) {
+                        window.closeCreateProjectModal();
+                    }
+                    // Reload projects from API to show the new project
+                    setTimeout(() => {
+                        if (window.loadProjects) {
+                            window.loadProjects();
+                        } else if (window.loadProjectsFromAPI) {
+                            window.loadProjectsFromAPI();
+                        } else {
+                            location.reload();
+                        }
+                    }, 500);
+                } else {
+                    throw new Error('Failed to create project - no ID returned');
+                }
+            } catch (error) {
+                console.error('Error creating project:', error);
+                alert('Failed to create project: ' + (error.message || 'Unknown error. Please check console for details.'));
+
+                // Re-enable button
+                const submitBtn = event.target.querySelector('button[type="submit"]');
+                if (submitBtn) {
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = 'Create Project';
+                }
+            }
+        };
+
+        // Close create modal when clicking outside
+        const createModal = document.getElementById('createProjectModal');
+        if (createModal) {
+            createModal.addEventListener('click', (e) => {
+                if (e.target.classList.contains('modal-overlay')) {
+                    if (window.closeCreateProjectModal) {
+                        window.closeCreateProjectModal();
+                    }
+                }
+            });
+        }
+
+        // Store API projects for modal opening (make globally accessible)
+        window.apiProjects = {};
+
+        // Create a project card element from API project data (matching demo structure exactly)
+        function createProjectCard(project, projectKey) {
+            const card = document.createElement('div');
+            card.className = 'project-card-grid';
+            card.dataset.projectId = project.id;
+            card.dataset.projectKey = projectKey;
+
+            // Determine status (match demo format: "Open", "In Progress", "Completed")
+            let status = project.status || 'open';
+            // Normalize status to match demo format
+            if (status.toLowerCase() === 'in-progress' || status.toLowerCase() === 'in progress') {
+                status = 'In Progress';
+            } else if (status.toLowerCase() === 'completed' || status.toLowerCase() === 'complete') {
+                status = 'Completed';
+            } else {
+                status = 'Open';
+            }
+            card.dataset.status = status;
+
+            // Get tech stack / skills for filtering (same as demo cards)
+            const techStack = project.tech_stack || [];
+            const requiredSkills = project.required_skills || [];
+            const allSkills = [...techStack, ...requiredSkills.map(s => typeof s === 'string' ? s : (s.name || s.skill?.name || s))].filter(Boolean);
+            card.dataset.tech = allSkills.join(',');
+
+            // Determine team size for filtering (same logic as demo)
+            let size = 'Small';
+            if (project.members_needed) {
+                if (project.members_needed >= 7) size = 'Large';
+                else if (project.members_needed >= 4) size = 'Medium';
+                else size = 'Small';
+            }
+            card.dataset.size = size;
+
+            // Skills display (max 4, same as demo)
+            const displaySkills = allSkills.slice(0, 4);
+            const skillsHTML = displaySkills.length > 0
+                ? displaySkills.map(skill => `<span class="skill-tag">${typeof skill === 'string' ? skill : (skill.name || skill)}</span>`).join('')
+                : '<span class="skill-tag">Open for all skills</span>';
+
+            // Members needed text (exact format as demo projects)
+            let membersText = '';
+            const currentMembers = project.current_members || (project.team_members ? project.team_members.length : 0);
+            const membersNeeded = project.members_needed || 0;
+            const remaining = membersNeeded - currentMembers;
+
+            if (membersNeeded === 0 || remaining <= 0) {
+                membersText = '👥 Team Complete';
+            } else if (remaining === 1) {
+                membersText = '👥 Need 1 more member';
+            } else {
+                membersText = `👥 Need ${remaining} more members`;
+            }
+
+            // Status badge class (lowercase with hyphen for CSS)
+            const statusClass = status.toLowerCase().replace(' ', '-');
+
+            // Build card HTML (exact structure as demo cards)
+            card.innerHTML = `
+                <h3 class="project-card-title">${project.title || 'Untitled Project'}</h3>
+                <p class="project-card-description">${project.description || 'No description available.'}</p>
+                <div class="project-card-skills">
+                    ${skillsHTML}
+                </div>
+                <div class="project-card-footer">
+                    <div class="project-card-meta">
+                        <span class="members-needed">${membersText}</span>
+                        <span class="project-status ${statusClass}">${status}</span>
+                    </div>
+                    <button class="btn btn-primary" onclick="openProjectModal('${projectKey}', true)">View Project</button>
+                </div>
+            `;
+
+            return card;
+        }
+
+        // Load projects from API and add to grid (make globally accessible)
+        window.loadProjectsFromAPI = async function () {
+            try {
+                if (!window.DevMateAPI || !window.DevMateAPI.projects) {
+                    console.log('API not loaded yet, will retry...');
+                    setTimeout(window.loadProjectsFromAPI, 1000);
+                    return;
+                }
+
+                const response = await window.DevMateAPI.projects.getAll({ per_page: 100 });
+
+                if (response && response.projects && response.projects.length > 0) {
+                    window.apiProjects = {};
+                    const projectsGrid = document.getElementById('projectsGrid');
+
+                    // Create a Set of existing demo project titles to avoid duplicates
+                    const existingTitles = new Set();
+                    const existingCards = projectsGrid.querySelectorAll('.project-card-grid');
+                    existingCards.forEach(card => {
+                        const title = card.querySelector('.project-card-title')?.textContent.trim();
+                        if (title) existingTitles.add(title.toLowerCase());
+                    });
+
+                    // Add each API project to the grid
+                    response.projects.forEach(project => {
+                        // Skip if project title already exists (demo project)
+                        if (existingTitles.has(project.title?.toLowerCase())) {
+                            console.log('Skipping duplicate project:', project.title);
+                            return;
+                        }
+
+                        // Store project data for modal
+                        const projectKey = `api-${project.id}`;
+                        window.apiProjects[projectKey] = project;
+
+                        // Create project card
+                        const projectCard = createProjectCard(project, projectKey);
+                        projectsGrid.appendChild(projectCard);
+                    });
+
+                    console.log(`✅ Loaded ${response.projects.length} projects from API`);
+                } else {
+                    console.log('No projects found in API response');
+                }
+            } catch (error) {
+                console.error('Error loading projects from API:', error);
+            }
+        }
+
+        // Make loadProjects globally accessible for refresh after creation
+        window.loadProjects = window.loadProjectsFromAPI;
+
+        // Also attach event listener to button and load projects on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            const createBtn = document.getElementById('createProjectBtn');
+            if (createBtn) {
+                createBtn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    if (window.openCreateProjectModal) {
+                        window.openCreateProjectModal();
+                    } else {
+                        console.error('openCreateProjectModal function not found');
+                        alert('Page is still loading. Please wait a moment and try again.');
+                    }
+                });
+            }
+
+            // Load projects from API and add them to the grid
+            if (window.loadProjectsFromAPI) {
+                window.loadProjectsFromAPI();
+            }
+        });
+    </script>
+</body>
+
+</html>

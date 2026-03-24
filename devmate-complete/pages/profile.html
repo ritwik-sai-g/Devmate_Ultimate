@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - DevMate</title>
+    <meta name="description" content="Your professional profile on DevMate.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css?v=3">
+</head>
+
+<body>
+    <!-- Dashboard Layout -->
+    <div class="dashboard-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="../index.html" class="sidebar-logo">DevMate</a>
+            </div>
+
+            <nav class="sidebar-nav">
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="dashboard.html" class="nav-item-link">
+                            <span class="nav-icon">🏠</span>
+                            <span class="nav-text">Home</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="discover.html" class="nav-item-link">
+                            <span class="nav-icon">🔍</span>
+                            <span class="nav-text">Discover</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="projects.html" class="nav-item-link">
+                            <span class="nav-icon">💡</span>
+                            <span class="nav-text">Projects</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="teams.html" class="nav-item-link">
+                            <span class="nav-icon">👥</span>
+                            <span class="nav-text">Teams</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="team-chat.html" class="nav-item-link">
+                            <span class="nav-icon">💬</span>
+                            <span class="nav-text">Team Chat</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="personal-chat.html" class="nav-item-link">
+                            <span class="nav-icon">📱</span>
+                            <span class="nav-text">Personal Chat</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="events.html" class="nav-item-link">
+                            <span class="nav-icon">📅</span>
+                            <span class="nav-text">Events</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="resources.html" class="nav-item-link">
+                            <span class="nav-icon">📚</span>
+                            <span class="nav-text">Resources</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="profile.html" class="nav-item-link">
+                            <span class="nav-icon">👤</span>
+                            <span class="nav-text">Profile</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- User Profile Card -->
+            <div class="sidebar-profile">
+                <div class="profile-avatar-small">U</div>
+                <div class="profile-info-small">
+                    <div class="profile-name-small">Ritwik</div>
+                    <div class="profile-college-small"></div>
+                </div>
+            </div>
+
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Profile Header -->
+            <div class="profile-header glass-panel">
+                <div class="profile-avatar">
+                    <div class="avatar-small">M</div>
+                </div>
+                <div class="profile-info">
+                    <h1 class="profile-name">Loading...</h1>
+                    <p class="profile-title">AI/ML Engineering Student | 3rd Year BTech CSE-Core</p>
+                    <p class="profile-location">📍 SRM Institute of Science and Technology</p>
+                    <div class="profile-links">
+                        <a href="mailto:marthanda@gmail.com" class="profile-link">
+                            <span>📧</span>
+                            <span>marthanda@gmail.com</span>
+                        </a>
+                        <a href="https://linkedin.com/in/marthanda" class="profile-link" target="_blank">
+                            <span>💼</span>
+                            <span>linkedin.com/in/marthanda</span>
+                        </a>
+                        <a href="https://github.com/marthanda" class="profile-link" target="_blank">
+                            <span>💻</span>
+                            <span>github.com/marthanda</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="profile-actions">
+                    <button class="btn btn-primary" id="editProfileBtn" onclick="openEditProfileModal()">Edit
+                        Profile</button>
+                    <button class="btn btn-secondary" onclick="handleLogout()">Log Out</button>
+                </div>
+            </div>
+
+            <!-- Profile Summary Card (project-style) -->
+            <section class="glass-panel profile-section" id="profileSummaryCard" style="margin-bottom: 2rem;">
+                <!-- Filled dynamically -->
+            </section>
+
+            <!-- Profile Content Grid -->
+            <div class="profile-grid">
+                <!-- About Me Section -->
+                <section class="glass-panel profile-section">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-content">
+                        <p>Passionate AI/ML engineering student currently pursuing 3rd year BTech in Computer Science
+                            Engineering (Core) at SRM Institute of Science and Technology. I'm a crazy coder who loves
+                            to work on innovative and interesting projects that push the boundaries of technology.</p>
+
+                        <p>My journey in tech is driven by an insatiable curiosity to solve new and challenging tasks. I
+                            believe in the power of artificial intelligence and machine learning to transform the world,
+                            and I'm dedicated to being part of that transformation.</p>
+
+                        <p>When I'm not coding, you'll find me exploring the latest AI research papers, experimenting
+                            with new frameworks, or collaborating with fellow developers on exciting projects. I thrive
+                            in team environments where creativity meets technical excellence.</p>
+
+                        <p><strong>What drives me:</strong> Building solutions that matter, learning cutting-edge
+                            technologies, and connecting with like-minded developers who share the same passion for
+                            innovation.</p>
+                    </div>
+                </section>
+
+                <!-- Skills Section -->
+                <section class="glass-panel profile-section">
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="section-content">
+                        <div class="skills-category">
+                            <h3 class="skills-category-title">Programming Languages</h3>
+                            <div class="skills-grid">
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">Java</span>
+                                <span class="skill-tag">C++</span>
+                                <span class="skill-tag">SQL</span>
+                            </div>
+                        </div>
+
+                        <div class="skills-category">
+                            <h3 class="skills-category-title">AI/ML & Data Science</h3>
+                            <div class="skills-grid">
+                                <span class="skill-tag">TensorFlow</span>
+                                <span class="skill-tag">PyTorch</span>
+                                <span class="skill-tag">Scikit-learn</span>
+                                <span class="skill-tag">Pandas</span>
+                                <span class="skill-tag">NumPy</span>
+                                <span class="skill-tag">OpenCV</span>
+                                <span class="skill-tag">Keras</span>
+                                <span class="skill-tag">Matplotlib</span>
+                            </div>
+                        </div>
+
+                        <div class="skills-category">
+                            <h3 class="skills-category-title">Web Development</h3>
+                            <div class="skills-grid">
+                                <span class="skill-tag">HTML</span>
+                                <span class="skill-tag">CSS</span>
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">React</span>
+                                <span class="skill-tag">Node.js</span>
+                                <span class="skill-tag">Express.js</span>
+                            </div>
+                        </div>
+
+                        <div class="skills-category">
+                            <h3 class="skills-category-title">Tools & Technologies</h3>
+                            <div class="skills-grid">
+                                <span class="skill-tag">Git</span>
+                                <span class="skill-tag">Docker</span>
+                                <span class="skill-tag">AWS</span>
+                                <span class="skill-tag">MongoDB</span>
+                                <span class="skill-tag">PostgreSQL</span>
+                                <span class="skill-tag">Jupyter</span>
+                                <span class="skill-tag">VS Code</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Interests Section -->
+                <section class="glass-panel profile-section">
+                    <h2 class="section-title">Interests & Passions</h2>
+                    <div class="section-content">
+                        <div class="interests-grid">
+                            <div class="interest-card">
+                                <div class="interest-icon">🤖</div>
+                                <h3>Artificial Intelligence</h3>
+                                <p>Exploring the frontiers of AI and its applications in solving real-world problems.
+                                </p>
+                            </div>
+                            <div class="interest-card">
+                                <div class="interest-icon">🧠</div>
+                                <h3>Machine Learning</h3>
+                                <p>Building intelligent systems that can learn and adapt from data.</p>
+                            </div>
+                            <div class="interest-card">
+                                <div class="interest-icon">🔬</div>
+                                <h3>Research & Innovation</h3>
+                                <p>Contributing to cutting-edge research in AI/ML and computer science.</p>
+                            </div>
+                            <div class="interest-card">
+                                <div class="interest-icon">🏆</div>
+                                <h3>Hackathons</h3>
+                                <p>Participating in coding competitions and building innovative solutions under
+                                    pressure.</p>
+                            </div>
+                            <div class="interest-card">
+                                <div class="interest-icon">👥</div>
+                                <h3>Team Collaboration</h3>
+                                <p>Working with diverse teams to create impactful technology solutions.</p>
+                            </div>
+                            <div class="interest-card">
+                                <div class="interest-icon">💡</div>
+                                <h3>Learning Projects</h3>
+                                <p>Constantly learning new technologies and applying them in practical projects.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Recent Projects Section -->
+                <section class="glass-panel profile-section">
+                    <h2 class="section-title">Recent Projects</h2>
+                    <div class="section-content">
+                        <div class="projects-list">
+                            <div class="project-item">
+                                <div class="project-header">
+                                    <h3 class="project-title">AI-Powered Study Assistant</h3>
+                                    <span class="project-status active">Active</span>
+                                </div>
+                                <p class="project-description">Developing an intelligent system that analyzes student
+                                    learning patterns and suggests personalized study paths using machine learning
+                                    algorithms.</p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">Python</span>
+                                    <span class="tech-tag">TensorFlow</span>
+                                    <span class="tech-tag">Flask</span>
+                                    <span class="tech-tag">React</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="#" class="project-link">View Project</a>
+                                    <a href="#" class="project-link">GitHub</a>
+                                </div>
+                            </div>
+
+                            <div class="project-item">
+                                <div class="project-header">
+                                    <h3 class="project-title">Sustainable Campus App</h3>
+                                    <span class="project-status active">Active</span>
+                                </div>
+                                <p class="project-description">Creating a mobile application to promote eco-friendly
+                                    practices and resource management on campus using Flutter and Firebase.</p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">Flutter</span>
+                                    <span class="tech-tag">Firebase</span>
+                                    <span class="tech-tag">Dart</span>
+                                    <span class="tech-tag">Node.js</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="#" class="project-link">View Project</a>
+                                    <a href="#" class="project-link">GitHub</a>
+                                </div>
+                            </div>
+
+                            <div class="project-item">
+                                <div class="project-header">
+                                    <h3 class="project-title">Blockchain Voting System</h3>
+                                    <span class="project-status active">Active</span>
+                                </div>
+                                <p class="project-description">Building a secure and transparent voting system using
+                                    blockchain technology to ensure integrity and prevent fraud.</p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">Solidity</span>
+                                    <span class="tech-tag">Web3.js</span>
+                                    <span class="tech-tag">React</span>
+                                    <span class="tech-tag">Ethereum</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="#" class="project-link">View Project</a>
+                                    <a href="#" class="project-link">GitHub</a>
+                                </div>
+                            </div>
+
+                            <div class="project-item">
+                                <div class="project-header">
+                                    <h3 class="project-title">Automated Code Review Tool</h3>
+                                    <span class="project-status completed">Completed</span>
+                                </div>
+                                <p class="project-description">Developed a Python-based tool for automated code review
+                                    using static analysis to improve code quality and catch potential bugs.</p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">Python</span>
+                                    <span class="tech-tag">AST</span>
+                                    <span class="tech-tag">Flask</span>
+                                    <span class="tech-tag">Docker</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="#" class="project-link">View Project</a>
+                                    <a href="#" class="project-link">GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="../js/api.js?v=4"></script>
+    <script src="../js/app.js?v=4"></script>
+    <script src="../js/dashboard-integration.js?v=4"></script>
+    <script>
+        function toggleNotifications() {
+            const dot = document.getElementById("notification-dot");
+            dot.style.display = dot.style.display === "none" ? "block" : "none";
+        }
+        (function () {
+            async function loadProfile() {
+                try {
+                    const url = new URL(window.location.href);
+                    const id = url.searchParams.get('id');
+                    let user;
+                    if (id) user = await DevMateAPI.users.getById(id);
+                    else user = await DevMateAPI.auth.getCurrentUser();
+                    if (!user) {
+                        // Redirect to login if not authenticated
+                        alert('Please log in to view your profile');
+                        window.location.href = '../index.html';
+                        return;
+                    }
+
+                    // Debug: log user data structure to help troubleshoot
+                    console.log('Profile User Data:', {
+                        name: user.name,
+                        skillsCount: user.skills ? user.skills.length : 0,
+                        skills: user.skills,
+                        interestsCount: user.interests ? user.interests.length : 0,
+                        interests: user.interests
+                    });
+
+                    const initial = (user.avatar || user.avatar_url || (user.name || user.email || 'U')[0]).toString().toUpperCase();
+                    const name = user.name || user.email;
+                    const collegeLabel = user.college || '';
+                    const courseLabel = user.course || '';
+                    const yearLabel = user.year || '';
+
+                    // Update avatar everywhere
+                    document.querySelectorAll('.profile-avatar-small, .avatar-small, .sidebar-profile .profile-avatar-small').forEach(e => e.textContent = initial);
+
+                    // Update sidebar profile card
+                    const sidebarName = document.querySelector('.sidebar-profile .profile-name-small');
+                    if (sidebarName) sidebarName.textContent = name;
+                    const sidebarCollege = document.querySelector('.sidebar-profile .profile-college-small');
+                    if (sidebarCollege) sidebarCollege.textContent = collegeLabel || '';
+
+                    // Update profile header
+                    const nameEl = document.querySelector('.profile-name');
+                    if (nameEl) nameEl.textContent = name;
+
+                    const titleEl = document.querySelector('.profile-title');
+                    if (titleEl) {
+                        const titleParts = [courseLabel, yearLabel].filter(Boolean);
+                        titleEl.textContent = titleParts.length > 0 ? titleParts.join(' | ') : (user.bio ? user.bio.substring(0, 50) + '...' : '');
+                    }
+
+                    const locEl = document.querySelector('.profile-location');
+                    if (locEl) locEl.textContent = collegeLabel ? `📍 ${collegeLabel}` : '';
+
+                    // Update profile links
+                    const emailLink = document.querySelector('a[href^="mailto:"]');
+                    if (emailLink && user.email) {
+                        emailLink.href = `mailto:${user.email}`;
+                        const emailSpan = emailLink.querySelectorAll('span')[1];
+                        if (emailSpan) emailSpan.textContent = user.email;
+                    }
+
+                    const li = document.querySelector('a[href*="linkedin"]');
+                    if (li) {
+                        if (user.linkedin_url) {
+                            li.href = user.linkedin_url.startsWith('http') ? user.linkedin_url : `https://${user.linkedin_url}`;
+                            const liSpan = li.querySelectorAll('span')[1];
+                            if (liSpan) liSpan.textContent = user.linkedin_url.replace(/^https?:\/\//, '');
+                            li.style.display = '';
+                        } else {
+                            li.style.display = 'none';
+                        }
+                    }
+
+                    const gh = document.querySelector('a[href*="github"]');
+                    if (gh) {
+                        if (user.github_username) {
+                            const ghUrl = `https://github.com/${user.github_username}`;
+                            gh.href = ghUrl;
+                            const ghSpan = gh.querySelectorAll('span')[1];
+                            if (ghSpan) ghSpan.textContent = ghUrl.replace('https://', '');
+                            gh.style.display = '';
+                        } else {
+                            gh.style.display = 'none';
+                        }
+                    }
+
+                    // About me/bio - replace ALL content (find section by "About Me" title)
+                    const allSections = document.querySelectorAll('.profile-section');
+                    let aboutSection = null;
+                    let skillsSection = null;
+
+                    // Find the correct sections by checking their titles
+                    allSections.forEach(section => {
+                        const title = section.querySelector('.section-title');
+                        if (title) {
+                            const titleText = title.textContent.trim();
+                            if (titleText === 'About Me') {
+                                aboutSection = section;
+                            } else if (titleText === 'Technical Skills') {
+                                skillsSection = section;
+                            }
+                        }
+                    });
+
+                    // Update About Me section - ONLY bio/description, no skills
+                    if (aboutSection) {
+                        const aboutContent = aboutSection.querySelector('.section-content');
+                        if (aboutContent) {
+                            if (user.bio && user.bio.trim()) {
+                                aboutContent.innerHTML = `<p>${user.bio.trim()}</p>`;
+                            } else {
+                                aboutContent.innerHTML = '<p style="color:var(--text-muted);">Add a bio to tell others about yourself.</p>';
+                            }
+                        }
+                    }
+
+                    // Skills section - replace ALL demo skills with user's actual skills from onboarding
+                    if (skillsSection) {
+                        const skillsContent = skillsSection.querySelector('.section-content');
+                        if (skillsContent) {
+                            // Extract skill names from the nested structure: user.skills[].skill.name
+                            let skillNames = [];
+                            if (user.skills && Array.isArray(user.skills) && user.skills.length > 0) {
+                                skillNames = user.skills.map(us => {
+                                    // Handle different possible structures
+                                    if (typeof us === 'string') {
+                                        return us;
+                                    }
+                                    // Standard structure: { skill: { name: "...", ... }, ... }
+                                    if (us && us.skill) {
+                                        if (typeof us.skill === 'string') {
+                                            return us.skill;
+                                        }
+                                        if (us.skill.name) {
+                                            return us.skill.name;
+                                        }
+                                    }
+                                    // Fallback: direct name property
+                                    if (us && us.name) {
+                                        return us.name;
+                                    }
+                                    return null;
+                                }).filter(s => s && s.trim());
+                            }
+
+                            if (skillNames.length > 0) {
+                                // Show all skills exactly as entered in onboarding - simple list, no categories
+                                skillsContent.innerHTML = `
+                                    <div class="skills-grid">
+                                        ${skillNames.map(s => `<span class="skill-tag">${s.trim()}</span>`).join('')}
+                                    </div>
+                                `;
+                            } else {
+                                skillsContent.innerHTML = '<p style="color:var(--text-muted);">No skills added yet. Add your skills during onboarding or edit your profile.</p>';
+                            }
+                        }
+                    }
+
+                    // Interests section - replace ALL interests with user's actual interests from onboarding
+                    const interestsGrid = document.querySelector('.interests-grid');
+                    if (interestsGrid) {
+                        // Extract interest names from the structure
+                        let interests = [];
+                        if (user.interests && Array.isArray(user.interests) && user.interests.length > 0) {
+                            interests = user.interests.map(i => {
+                                // Handle different possible structures
+                                if (typeof i === 'string') {
+                                    return i;
+                                }
+                                // Standard structure: { name: "...", ... } or { interest_name: "...", ... }
+                                if (i && i.name) {
+                                    return i.name;
+                                }
+                                if (i && i.interest_name) {
+                                    return i.interest_name;
+                                }
+                                return null;
+                            }).filter(i => i && i.trim());
+                        }
+
+                        if (interests.length > 0) {
+                            // Show all interests exactly as entered in onboarding
+                            const icons = ['⭐', '🚀', '💡', '🎯', '🌟', '🔥', '⚡', '🎨', '📚', '🏆', '🌱', '🎓'];
+                            interestsGrid.innerHTML = interests.map((interest, idx) => `
+                                <div class="interest-card">
+                                    <div class="interest-icon">${icons[idx % icons.length]}</div>
+                                    <h3>${interest.trim()}</h3>
+                                    <p></p>
+                                </div>
+                            `).join('');
+                        } else {
+                            interestsGrid.innerHTML = '<div style="color:var(--text-muted);grid-column:1/-1;padding:2rem;text-align:center;">Add your interests to personalize your profile.</div>';
+                        }
+                    }
+
+                    // Load user's projects - replace ALL demo projects
+                    try {
+                        const resp = await DevMateAPI.projects.getByUser(user.id, { per_page: 10 });
+                        const list = document.querySelector('.projects-list');
+                        if (list) {
+                            if (resp && resp.projects && resp.projects.length > 0) {
+                                list.innerHTML = resp.projects.map(proj => {
+                                    const tech = (proj.tech_stack || []).map(t => typeof t === 'string' ? t : (t.name || '')).filter(Boolean);
+                                    const status = proj.status || 'active';
+                                    return `
+                                        <div class="project-item">
+                                            <div class="project-header">
+                                                <h3 class="project-title">${proj.title || 'Untitled Project'}</h3>
+                                                <span class="project-status ${status}">${status.charAt(0).toUpperCase() + status.slice(1)}</span>
+                                            </div>
+                                            <p class="project-description">${proj.description || 'No description available.'}</p>
+                                            ${tech.length > 0 ? `<div class="project-tech">${tech.map(t => `<span class="tech-tag">${t}</span>`).join('')}</div>` : ''}
+                                            <div class="project-links">
+                                                <a href="projects.html?id=${proj.id}" class="project-link">View Project</a>
+                                                ${proj.github_url ? `<a href="${proj.github_url}" class="project-link" target="_blank">GitHub</a>` : ''}
+                                            </div>
+                                        </div>
+                                    `;
+                                }).join('');
+                            } else {
+                                list.innerHTML = '<div style="color:var(--text-muted);padding:2rem;text-align:center;">No projects yet. <a href="projects.html" style="color:var(--accent-primary);">Create your first project</a> from the Projects page.</div>';
+                            }
+                        }
+                    } catch (e) {
+                        console.error('Error loading projects:', e);
+                        const list = document.querySelector('.projects-list');
+                        if (list) {
+                            list.innerHTML = '<div style="color:var(--text-muted);padding:2rem;text-align:center;">Unable to load projects. <a href="projects.html" style="color:var(--accent-primary);">Go to Projects</a></div>';
+                        }
+                    }
+                } catch (e) {
+                    console.error('Error loading profile:', e);
+                }
+            }
+            function renderProfileSummary(user) {
+                const skills = (user.skills || []).map(us => us.skill && us.skill.name).filter(Boolean).slice(0, 6);
+                const interests = (user.interests || []).map(i => i.name || i.interest_name).filter(Boolean).slice(0, 4);
+                const metaLines = [user.college, user.course, user.year].filter(Boolean).join(' • ');
+                const initial = (user.avatar || user.avatar_url || (user.name || user.email || 'U')[0]).toString().toUpperCase();
+                const card = `
+                    <div class="project-card-grid" style="display:flex; gap:1rem; align-items:flex-start;">
+                        <div class="profile-card-avatar" style="width:64px;height:64px;font-size:1.5rem;">${initial}</div>
+                        <div style="flex:1;">
+                            <h3 class="project-card-title">${user.name || user.email}</h3>
+                            <p class="project-card-description" style="-webkit-line-clamp: 2;">${user.bio || ''}</p>
+                            ${metaLines ? `<div class="project-meta"><span>${metaLines}</span></div>` : ''}
+                            ${skills.length ? `<div class="project-card-skills">${skills.map(s => `<span class="skill-tag">${s}</span>`).join('')}</div>` : ''}
+                            ${interests.length ? `<div class="project-card-skills">${interests.map(s => `<span class="skill-tag">${s}</span>`).join('')}</div>` : ''}
+                            <div class="project-card-footer">
+                                <div class="project-card-meta"></div>
+                                <div>
+                                    <a class="btn btn-secondary" href="mailto:${user.email}">Contact</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>`;
+                const container = document.getElementById('profileSummaryCard');
+                if (container) container.innerHTML = card;
+            }
+            if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', loadProfile); else loadProfile();
+        })();
+    </script>
+
+    <!-- Edit Profile Modal -->
+    <div class="modal-overlay" id="editProfileModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeEditProfileModal()">×</button>
+            <div class="modal-body">
+                <h2 class="modal-title">Edit Profile</h2>
+
+                <form id="editProfileForm">
+                    <!-- Name -->
+                    <div style="margin-bottom: 1rem;">
+                        <label
+                            style="display: block; color: var(--text-primary); margin-bottom: 0.5rem; font-weight: 500;">Full
+                            Name</label>
+                        <input type="text" id="editName" placeholder="Full Name" class="form-input" required>
+                    </div>
+
+                    <!-- Email (Read-only) -->
+                    <div style="margin-bottom: 1rem;">
+                        <label
+                            style="display: block; color: var(--text-primary); margin-bottom: 0.5rem; font-weight: 500;">Email</label>
+                        <input type="email" id="editEmail" placeholder="Email" class="form-input" readonly>
+                    </div>
+
+                    <!-- College -->
+                    <div style="margin-bottom: 1rem;">
+                        <label
+                            style="display: block; color: var(--text-primary); margin-bottom: 0.5rem; font-weight: 500;">College</label>
+                        <input type="text" id="editCollege" placeholder="College Name" class="form-input">
+                    </div>
+
+                    <!-- Year -->
+                    <div style="margin-bottom: 1rem;">
+                        <label
+                            style="display: block; color: var(--text-primary); margin-bottom: 0.5rem; font-weight: 500;">Year</label>
+                        <input type="text" id="editYear" placeholder="e.g., 3rd Year" class="form-input">
+                    </div>
+
+                    <!-- Course -->
+                    <div style="margin-bottom: 1rem;">
+                        <label
+                            style="display: block; color: var(--text-primary); margin-bottom: 0.5rem; font-weight: 500;">Course</label>
+                        <input type="text" id="editCourse" placeholder="e.g., B.Tech CSE" class="form-input">
+                    </div>
+
+                    <!-- Bio -->
+                    <div style="margin-bottom: 1rem;">
+                        <label
+                            style="display: block; color: var(--text-primary); margin-bottom: 0.5rem; font-weight: 500;">Bio</label>
+                        <textarea id="editBio" placeholder="Tell us about yourself..." class="form-input"
+                            style="min-height: 100px; resize: vertical;"></textarea>
+                    </div>
+
+                    <!-- GitHub Username -->
+                    <div style="margin-bottom: 1rem;">
+                        <label
+                            style="display: block; color: var(--text-primary); margin-bottom: 0.5rem; font-weight: 500;">GitHub
+                            Username</label>
+                        <input type="text" id="editGithub" placeholder="GitHub username" class="form-input">
+                    </div>
+
+                    <!-- LinkedIn URL -->
+                    <div style="margin-bottom: 1.5rem;">
+                        <label
+                            style="display: block; color: var(--text-primary); margin-bottom: 0.5rem; font-weight: 500;">LinkedIn
+                            URL</label>
+                        <input type="url" id="editLinkedin" placeholder="https://linkedin.com/in/yourname"
+                            class="form-input">
+                    </div>
+
+                    <!-- Skills Management -->
+                    <div style="margin-bottom: 1.5rem;">
+                        <label
+                            style="display: block; color: var(--text-primary); margin-bottom: 0.5rem; font-weight: 500;">Skills</label>
+                        <div style="display: flex; gap: 0.5rem; margin-bottom: 1rem;">
+                            <input type="text" id="newSkillInput" placeholder="Add a skill (e.g., JavaScript, React)"
+                                class="form-input" style="flex: 1;">
+                            <button type="button" onclick="addSkillToModal()" class="btn btn-primary"
+                                style="min-width: 100px;">Add Skill</button>
+                        </div>
+                        <div id="skillsContainer" style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                            <!-- Skills will be added here dynamically -->
+                        </div>
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="modal-actions">
+                        <button type="submit" class="btn btn-primary">Save Changes</button>
+                        <button type="button" onclick="closeEditProfileModal()"
+                            class="btn btn-secondary">Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Skill management variables
+        let editingSkills = [];
+
+        function addSkillToModal() {
+            const skillInput = document.getElementById('newSkillInput');
+            const skillName = skillInput.value.trim();
+
+            if (!skillName) {
+                alert('Please enter a skill name');
+                return;
+            }
+
+            if (editingSkills.includes(skillName)) {
+                alert('This skill is already added');
+                return;
+            }
+
+            editingSkills.push(skillName);
+            skillInput.value = '';
+            renderSkillsContainer();
+        }
+
+        function removeSkillFromModal(skillName) {
+            editingSkills = editingSkills.filter(s => s !== skillName);
+            renderSkillsContainer();
+        }
+
+        function renderSkillsContainer() {
+            const container = document.getElementById('skillsContainer');
+            container.innerHTML = editingSkills.map(skill => `
+                <div style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1rem; background: rgba(0, 200, 255, 0.2); border: 1px solid var(--primary-color); border-radius: 20px; color: var(--text-primary); font-size: 0.9rem;">
+                    <span>${skill}</span>
+                    <button type="button" onclick="removeSkillFromModal('${skill}')" style="background: none; border: none; color: var(--primary-color); cursor: pointer; font-weight: bold;">&times;</button>
+                </div>
+            `).join('');
+        }
+
+        // Edit Profile Functions
+        function openEditProfileModal() {
+            const modal = document.getElementById('editProfileModal');
+            if (!modal) return;
+
+            // Load current user data into form
+            if (window.DevMateAPI && window.DevMateAPI.auth) {
+                window.DevMateAPI.auth.getCurrentUser().then(user => {
+                    if (user) {
+                        document.getElementById('editName').value = user.name || '';
+                        document.getElementById('editEmail').value = user.email || '';
+                        document.getElementById('editCollege').value = user.college || '';
+                        document.getElementById('editYear').value = user.year || '';
+                        document.getElementById('editCourse').value = user.course || '';
+                        document.getElementById('editBio').value = user.bio || '';
+                        document.getElementById('editGithub').value = user.github_username || '';
+                        document.getElementById('editLinkedin').value = user.linkedin_url || '';
+
+                        // Load current skills
+                        editingSkills = [];
+                        if (user.skills && Array.isArray(user.skills) && user.skills.length > 0) {
+                            editingSkills = user.skills.map(s => {
+                                if (typeof s === 'string') return s;
+                                if (s.skill && typeof s.skill === 'string') return s.skill;
+                                if (s.skill && s.skill.name) return s.skill.name;
+                                if (s.name) return s.name;
+                                return null;
+                            }).filter(s => s);
+                        }
+                        renderSkillsContainer();
+
+                        modal.classList.add('show');
+                    }
+                }).catch(err => console.error('Error loading user:', err));
+            }
+        }
+
+        function closeEditProfileModal() {
+            const modal = document.getElementById('editProfileModal');
+            if (modal) modal.classList.remove('show');
+        }
+
+        // Close modal when clicking overlay
+        document.getElementById('editProfileModal')?.addEventListener('click', function (e) {
+            if (e.target === this) closeEditProfileModal();
+        });
+
+        // Handle form submission
+        document.getElementById('editProfileForm')?.addEventListener('submit', async function (e) {
+            e.preventDefault();
+
+            if (!window.DevMateAPI || !window.DevMateAPI.auth) {
+                alert('API not available');
+                return;
+            }
+
+            try {
+                const currentUser = await window.DevMateAPI.auth.getCurrentUser();
+                if (!currentUser) {
+                    alert('User not authenticated');
+                    return;
+                }
+
+                const profileData = {
+                    name: document.getElementById('editName').value.trim(),
+                    college: document.getElementById('editCollege').value.trim(),
+                    year: document.getElementById('editYear').value.trim(),
+                    course: document.getElementById('editCourse').value.trim(),
+                    bio: document.getElementById('editBio').value.trim(),
+                    github_username: document.getElementById('editGithub').value.trim(),
+                    linkedin_url: document.getElementById('editLinkedin').value.trim(),
+                    skills: editingSkills
+                };
+
+                // Validate required fields
+                if (!profileData.name) {
+                    alert('Please enter your name');
+                    return;
+                }
+
+                // Call API to update profile
+                const response = await fetch(`http://localhost:5000/api/users/${currentUser.id}`, {
+                    method: 'PUT',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    credentials: 'include',
+                    body: JSON.stringify(profileData)
+                });
+
+                if (response.ok) {
+                    const updatedUser = await response.json();
+                    alert('✓ Profile updated successfully!');
+                    closeEditProfileModal();
+                    // Reload profile to show updated data
+                    if (typeof loadProfile === 'function') {
+                        loadProfile();
+                    }
+                } else {
+                    const error = await response.json();
+                    alert('Error: ' + (error.error || 'Failed to update profile'));
+                }
+            } catch (error) {
+                console.error('Error updating profile:', error);
+                alert('Error: ' + error.message);
+            }
+        });
+
+        // Handle Logout
+        async function handleLogout() {
+            try {
+                // Call logout endpoint
+                const response = await fetch('http://localhost:5000/api/auth/logout', {
+                    method: 'POST',
+                    credentials: 'include',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    }
+                });
+
+                if (response.ok) {
+                    alert('Logged out successfully!');
+                    // Redirect to landing page
+                    window.location.href = '../index.html';
+                } else {
+                    alert('Error logging out');
+                }
+            } catch (error) {
+                console.error('Logout error:', error);
+                // Still redirect even if error occurs
+                window.location.href = '../index.html';
+            }
+        }
+    </script>
+</body>
+
+</html>

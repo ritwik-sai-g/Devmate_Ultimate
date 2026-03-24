@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - DevMate</title>
+    <meta name="description" content="Discover and register for hackathons, workshops, and tech events.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css?v=2">
+</head>
+
+<body>
+    <!-- Dashboard Layout -->
+    <div class="dashboard-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="../index.html" class="sidebar-logo">DevMate</a>
+            </div>
+
+            <nav class="sidebar-nav">
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="dashboard.html" class="nav-item-link">
+                            <span class="nav-icon">🏠</span>
+                            <span class="nav-text">Home</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="discover.html" class="nav-item-link">
+                            <span class="nav-icon">🔍</span>
+                            <span class="nav-text">Discover</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="projects.html" class="nav-item-link">
+                            <span class="nav-icon">💡</span>
+                            <span class="nav-text">Projects</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="teams.html" class="nav-item-link">
+                            <span class="nav-icon">👥</span>
+                            <span class="nav-text">Teams</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="team-chat.html" class="nav-item-link">
+                            <span class="nav-icon">💬</span>
+                            <span class="nav-text">Team Chat</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="personal-chat.html" class="nav-item-link">
+                            <span class="nav-icon">📱</span>
+                            <span class="nav-text">Personal Chat</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="events.html" class="nav-item-link">
+                            <span class="nav-icon">📅</span>
+                            <span class="nav-text">Events</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="resources.html" class="nav-item-link">
+                            <span class="nav-icon">📚</span>
+                            <span class="nav-text">Resources</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="profile.html" class="nav-item-link">
+                            <span class="nav-icon">👤</span>
+                            <span class="nav-text">Profile</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- User Profile Card -->
+            <div class="sidebar-profile">
+                <div class="profile-avatar-small">U</div>
+                <div class="profile-info-small">
+                    <div class="profile-name-small">Loading...</div>
+                    <div class="profile-college-small"></div>
+                </div>
+            </div>
+
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content" id="mainContent">
+            <!-- Header Bar -->
+            <header class="content-header">
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Search events, hackathons, or workshops..."
+                        id="searchInput">
+                </div>
+                <div class="header-actions">
+                    <div class="notification-container">
+                        <button class="notification-bell" id="notificationBell">
+                            🔔
+                            <span class="notification-dot" id="notificationDot"></span>
+                        </button>
+                        <div class="notification-dropdown" id="notificationDropdown">
+                            <div class="notification-header">Notifications</div>
+                            <div class="notification-item">
+                                <span class="notification-text">New message from Priya Sharma</span>
+                                <span class="notification-time">2 min ago</span>
+                            </div>
+                            <div class="notification-item">
+                                <span class="notification-text">Your team "AI Study Assistant" has an update</span>
+                                <span class="notification-time">5 min ago</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="profile.html" class="profile-avatar">M</a>
+                </div>
+            </header>
+
+            <!-- Coming Soon Section -->
+            <div
+                style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 80vh; padding: 2rem;">
+                <h1
+                    style="font-family: var(--font-heading); font-size: 3.5rem; font-weight: 700; color: var(--primary-color); margin-bottom: 1rem; text-align: center;">
+                    Coming Soon 🚀</h1>
+                <p
+                    style="font-family: var(--font-body); font-size: 1.2rem; color: var(--text-muted); margin-bottom: 2rem; text-align: center; max-width: 600px;">
+                    We're working hard to bring you the Events feature. Stay tuned for updates!</p>
+                <a href="dashboard.html"
+                    style="padding: 0.75rem 2rem; background-color: var(--primary-color); color: white; border-radius: 8px; text-decoration: none; font-weight: 500; font-family: var(--font-body); transition: all 0.3s ease;">←
+                    Back to Dashboard</a>
+            </div>
+            <div class="events-header">
+                <h1 class="page-title">Events & Hackathons</h1>
+                <p class="page-subtitle">Discover exciting events, workshops, and hackathons happening around you</p>
+            </div>
+
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label for="event-type" class="filter-label">Type:</label>
+                    <select id="event-type" class="form-select">
+                        <option value="all">All</option>
+                        <option value="hackathon">Hackathon</option>
+                        <option value="workshop">Workshop</option>
+                        <option value="webinar">Webinar</option>
+                        <option value="conference">Conference</option>
+                        <option value="technical">Technical</option>
+                        <option value="non-technical">Non-Technical</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="college-filter" class="filter-label">College:</label>
+                    <select id="college-filter" class="form-select">
+                        <option value="srm">SRM Institute of Science and Technology</option>
+                        <option value="all">All Colleges</option>
+                        <option value="iit-madras">Indian Institute of Technology Madras</option>
+                        <option value="nit-trichy">National Institute of Technology Tiruchirappalli</option>
+                        <option value="anna-university">Anna University</option>
+                        <option value="vit">Vellore Institute of Technology</option>
+                        <option value="sathyabama">Sathyabama Institute of Science and Technology</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="date-filter" class="filter-label">Date:</label>
+                    <input type="date" id="date-filter" class="form-input">
+                </div>
+                <button class="btn btn-primary">Apply Filters</button>
+            </div>
+
+            <section class="events-list">
+                <h2 class="section-title">Upcoming Events</h2>
+                <div class="grid-container">
+                    <!-- SRM Institute Events (Prioritized) -->
+                    <div class="glass-card event-card">
+                        <h3 class="card-title">SRM Hackathon 2025: Code for Change</h3>
+                        <p class="card-subtitle">SRM Institute of Science and Technology</p>
+                        <p class="card-text">Join SRM's annual hackathon to build innovative solutions for social
+                            impact. Cash prizes and internship opportunities!</p>
+                        <div class="event-meta">
+                            <span>📅 Oct 26-27, 2025</span>
+                            <span>📍 Main Auditorium, SRM</span>
+                        </div>
+                        <button class="btn btn-primary">Register Now</button>
+                    </div>
+                    <div class="glass-card event-card">
+                        <h3 class="card-title">AI/ML Workshop Series</h3>
+                        <p class="card-subtitle">SRM Institute of Science and Technology</p>
+                        <p class="card-text">Hands-on workshops covering Python, TensorFlow, and practical AI/ML
+                            applications. Beginners welcome!</p>
+                        <div class="event-meta">
+                            <span>📅 Nov 1-15, 2025</span>
+                            <span>📍 Online & Campus Labs</span>
+                        </div>
+                        <button class="btn btn-primary">Register Now</button>
+                    </div>
+                    <div class="glass-card event-card">
+                        <h3 class="card-title">TechFest 2025: Innovate & Inspire</h3>
+                        <p class="card-subtitle">SRM Institute of Science and Technology</p>
+                        <p class="card-text">SRM's biggest technical festival featuring coding competitions, robotics,
+                            and guest lectures from industry leaders.</p>
+                        <div class="event-meta">
+                            <span>📅 Dec 5-7, 2025</span>
+                            <span>📍 SRM Campus</span>
+                        </div>
+                        <button class="btn btn-primary">Register Now</button>
+                    </div>
+
+                    <!-- Other College Events -->
+                    <div class="glass-card event-card">
+                        <h3 class="card-title">NIT Trichy CodeSprint</h3>
+                        <p class="card-subtitle">National Institute of Technology Tiruchirappalli</p>
+                        <p class="card-text">A 24-hour coding challenge for competitive programmers. Test your skills
+                            and win exciting prizes!</p>
+                        <div class="event-meta">
+                            <span>📅 Nov 10-11, 2025</span>
+                            <span>📍 NIT Trichy Campus</span>
+                        </div>
+                        <button class="btn btn-primary">Register Now</button>
+                    </div>
+                </div>
+            </section>
+    </div>
+    </main>
+    </div>
+
+    <script src="../js/api.js?v=2"></script>
+    <script src="../js/app.js?v=2"></script>
+    <script>
+        function toggleNotifications() {
+            const dot = document.getElementById("notification-dot");
+            dot.style.display = dot.style.display === "none" ? "block" : "none";
+        }
+    </script>
+</body>
+
+</html>
